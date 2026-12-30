@@ -1,0 +1,29 @@
+{
+  "answer": {
+    "abstention_rate": 1.0,
+    "answerable_items": 49,
+    "correctness": 0.9333,
+    "faithfulness": 1.0,
+    "false_abstention_rate": 0.6939,
+    "grounded_rate": 0.9286,
+    "judge_agreement": null,
+    "judge_model": "gemini-3.5-flash-lite",
+    "judge_prompt_version": "judge-v1",
+    "judged": 15,
+    "note": "UNVERIFIED: judge agreement has not been hand-graded. Section 7 withholds publication below 85% agreement.",
+    "status": "measured",
+    "unanswerable_items": 7,
+    "verified": false
+  },
+  "arm": "A_dense",
+  "config_hash": "1e3a4b3a88a8",
+  "items_evaluated": 56,
+  "items_scored_for_retrieval": 49,
+  "retrieval": {
+    "mrr@5": 0.173469,
+    "ndcg@10": 0.217702,
+    "precision@5": 0.044898,
+    "recall@10": 0.306122,
+    "recall@5": 0.204082
+  }
+}

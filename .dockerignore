@@ -1,0 +1,24 @@
+# The build context is sent to the daemon on every build. Without this the
+# 1.2GB virtualenv goes with it, and a Linux image would not be able to use
+# those macOS wheels anyway.
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets never enter an image layer.
+.env
+
+# Data the container reads through bind mounts, not from the image. Baking
+# these in would make the image stale the moment the corpus or index changed.
+corpus/raw/
+corpus/text/
+indexes/
+runs/
+tuning/
+
+.git/
+.github/
+*.md
+!README.md

@@ -1,0 +1,12 @@
+name: D_fusion_rerank
+description: >
+  The full treatment: BM25 + dense fused by RRF to a deep candidate pool, then
+  cross-encoder reranked down to k. This is the arm the project's central claim
+  is about.
+use_dense: true
+use_sparse: true
+fusion: rrf
+rrf_k: 20             # dev sweep
+fusion_pool_depth: 25 # dev sweep
+candidate_depth: 50   # dev sweep: recall plateaus at 50; 100 adds nothing
+rerank: true

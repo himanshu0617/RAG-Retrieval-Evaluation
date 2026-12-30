@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "items": 49,
+  "k": 5,
+  "hnsw_ef_search": 128,
+  "identical_ordering": 49,
+  "identical_ordering_fraction": 1.0,
+  "mean_jaccard": 1.0,
+  "chroma_recall": 0.2041,
+  "qdrant_recall": 0.2041,
+  "ci_lower": 0.0,
+  "ci_upper": 0.0,
+  "passed": true
+}

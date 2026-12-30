@@ -1,0 +1,10 @@
+name: B_bm25
+description: >
+  Pure lexical matching. Isolates how much of the task BM25 alone solves --
+  and doubles as the Section 8 difficulty check: if this arm scores high, the
+  eval set is too lexical.
+use_dense: false
+use_sparse: true
+fusion: none
+candidate_depth: 10
+rerank: false

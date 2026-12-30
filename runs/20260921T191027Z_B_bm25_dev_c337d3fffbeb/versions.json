@@ -1,0 +1,39 @@
+{
+  "machine": "arm64",
+  "models": {
+    "embedding": {
+      "device": "cpu",
+      "model_id": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+    },
+    "generator": {
+      "model_id": "gemini-3.5-flash-lite"
+    },
+    "judge": {
+      "model_id": "gemini-3.5-flash-lite"
+    },
+    "reranker": {
+      "device": "cpu",
+      "model_id": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70"
+    }
+  },
+  "packages": {
+    "chromadb": "1.5.9",
+    "google-genai": "2.24.0",
+    "langchain-core": "1.6.3",
+    "numpy": "2.5.3",
+    "pydantic": "2.13.5",
+    "qdrant-client": "1.19.1",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "6.1.0",
+    "torch": "2.14.0",
+    "transformers": "5.17.0"
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "store": {
+    "chunks_indexed": 3867,
+    "kind": "chroma"
+  }
+}

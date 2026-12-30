@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local model / index caches — reproducible from config, not committed
+.cache/
+indexes/
+qdrant_storage/
+
+# Corpus source files are re-fetchable from corpus/manifest.json
+corpus/raw/
+corpus/text/
+corpus/*/raw/
+corpus/*/text/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Local setup notes are not part of the repository
+RUNNING.md
+
+# OS
+.DS_Store
+
+# Docker volume mount target
+indexes/
+
+# Unrelated Node lockfile from the editor environment
+package-lock.json

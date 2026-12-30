@@ -1,0 +1,9 @@
+{
+  "eval_set_path": "evalset/eval_set_v1.jsonl",
+  "eval_set_sha256": "2a873b68f90f3bc78575e89f68fa2ca14d3625ce020b96da7d8fbb790e74d359",
+  "eval_set_version": "1.0",
+  "items_evaluated": 25,
+  "split": "dev",
+  "split_path": "/Users/tejas08/Desktop/my rag project/evalset/split.json",
+  "split_sha256": "085b6f8deb4724ab450210da1d2e8fa43a65556820e89298cb660480649b9a46"
+}

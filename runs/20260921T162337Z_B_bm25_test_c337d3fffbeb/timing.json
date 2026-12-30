@@ -1,0 +1,28 @@
+{
+  "budget_ms": {
+    "p95_generation_ms": 4000,
+    "p95_rerank_ms": 700,
+    "p95_retrieval_ms": 300,
+    "p95_total_ms": 5000
+  },
+  "note": "Retrieval only; generation is not wired up until M8. Measured on a warm model -- see warmup_ms for the one-time load cost, which is excluded from the percentiles.",
+  "priced_cost_usd": null,
+  "stages": {
+    "retrieval": {
+      "count": 56,
+      "max_ms": 48.78,
+      "mean_ms": 14.621,
+      "p50_ms": 13.566,
+      "p95_ms": 21.581
+    },
+    "retrieval_total": {
+      "count": 56,
+      "max_ms": 48.78,
+      "mean_ms": 14.621,
+      "p50_ms": 13.566,
+      "p95_ms": 21.581
+    }
+  },
+  "tokens": null,
+  "warmup_ms": 2.257
+}

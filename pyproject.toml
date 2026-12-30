@@ -1,0 +1,68 @@
+[project]
+name = "rag-retrieval-eval"
+version = "0.1.0"
+description = "Measured evaluation of hybrid retrieval + cross-encoder reranking against a dense-only baseline"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    # Config, logging, validation
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "pyyaml>=6.0.2",
+    "structlog>=24.4",
+    # Orchestration
+    "langchain-core>=0.3.29",
+    "langgraph>=0.2.60",
+    # Retrieval: local embeddings + sparse + reranking
+    "sentence-transformers>=3.3.1",
+    "torch>=2.5.1",
+    "rank-bm25>=0.2.2",
+    # Vector stores
+    "chromadb>=0.5.23",
+    "qdrant-client>=1.12.1",
+    # Generation / judging
+    "google-genai>=0.8.0",
+    "tenacity>=9.0.0",
+    # Corpus fetch + parse
+    "httpx>=0.28.1",
+    "lxml>=5.3.0",
+    "beautifulsoup4>=4.12.3",
+    # Metrics / statistics
+    "numpy>=2.1.3",
+    # Service
+    "fastapi>=0.115.6",
+    "uvicorn[standard]>=0.34.0",
+]
+
+[project.scripts]
+ragval = "src.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.8.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "slow: tests that load models or hit the network",
+    "needs_api_key: tests requiring a Gemini API key",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

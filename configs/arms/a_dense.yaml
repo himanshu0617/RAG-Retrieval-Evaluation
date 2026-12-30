@@ -1,0 +1,12 @@
+name: A_dense
+description: >
+  Baseline. Dense retrieval only, no fusion, no reranking. Every other arm is
+  measured against this one.
+use_dense: true
+use_sparse: false
+fusion: none
+# k=5 enters the prompt. The list extends to 10 solely so the secondary metric
+# column (recall@10, nDCG@10) can be computed; nothing below rank 5 is ever
+# shown to the generator.
+candidate_depth: 10
+rerank: false

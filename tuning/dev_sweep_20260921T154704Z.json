@@ -1,0 +1,220 @@
+{
+  "generated_at": "2026-09-21T15:39:49.496284+00:00",
+  "split": "dev",
+  "items": 22,
+  "note": "Dev-split sweep for knob selection. NOT a result: no config hash, no per-item records, no confidence intervals. Test-split numbers come from scripts/run_arm.py after these knobs are pinned into the arm configs.",
+  "embedding": {
+    "model_id": "BAAI/bge-small-en-v1.5",
+    "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+  },
+  "rerank": [
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 10,
+      "recall@5": 0.272727,
+      "recall@10": 0.318182,
+      "mrr@5": 0.299242,
+      "pool_ceiling_recall": 0.318182,
+      "headroom_left": 0.045455,
+      "wall_s_uncached": 33.5
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 25,
+      "recall@5": 0.318182,
+      "recall@10": 0.318182,
+      "mrr@5": 0.261364,
+      "pool_ceiling_recall": 0.409091,
+      "headroom_left": 0.090909,
+      "wall_s_uncached": 44.68
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 50,
+      "recall@5": 0.363636,
+      "recall@10": 0.363636,
+      "mrr@5": 0.265152,
+      "pool_ceiling_recall": 0.5,
+      "headroom_left": 0.136364,
+      "wall_s_uncached": 65.47
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 100,
+      "recall@5": 0.363636,
+      "recall@10": 0.363636,
+      "mrr@5": 0.265152,
+      "pool_ceiling_recall": 0.5,
+      "headroom_left": 0.136364,
+      "wall_s_uncached": 0.0
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "dense+rerank",
+      "candidate_depth": 10,
+      "recall@5": 0.090909,
+      "recall@10": 0.090909,
+      "mrr@5": 0.102273,
+      "pool_ceiling_recall": 0.090909,
+      "headroom_left": 0.0,
+      "wall_s_uncached": 0.0
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "dense+rerank",
+      "candidate_depth": 25,
+      "recall@5": 0.181818,
+      "recall@10": 0.181818,
+      "mrr@5": 0.132576,
+      "pool_ceiling_recall": 0.227273,
+      "headroom_left": 0.045455,
+      "wall_s_uncached": 0.0
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "dense+rerank",
+      "candidate_depth": 50,
+      "recall@5": 0.181818,
+      "recall@10": 0.181818,
+      "mrr@5": 0.122727,
+      "pool_ceiling_recall": 0.318182,
+      "headroom_left": 0.136364,
+      "wall_s_uncached": 72.44
+    },
+    {
+      "reranker": "bge_base",
+      "model_id": "BAAI/bge-reranker-base",
+      "strategy": "dense+rerank",
+      "candidate_depth": 100,
+      "recall@5": 0.227273,
+      "recall@10": 0.272727,
+      "mrr@5": 0.17197,
+      "pool_ceiling_recall": 0.545455,
+      "headroom_left": 0.318182,
+      "wall_s_uncached": 144.88
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 10,
+      "recall@5": 0.227273,
+      "recall@10": 0.318182,
+      "mrr@5": 0.209848,
+      "pool_ceiling_recall": 0.318182,
+      "headroom_left": 0.090909,
+      "wall_s_uncached": 8.45
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 25,
+      "recall@5": 0.227273,
+      "recall@10": 0.272727,
+      "mrr@5": 0.24697,
+      "pool_ceiling_recall": 0.409091,
+      "headroom_left": 0.181818,
+      "wall_s_uncached": 9.17
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 50,
+      "recall@5": 0.227273,
+      "recall@10": 0.318182,
+      "mrr@5": 0.25303,
+      "pool_ceiling_recall": 0.5,
+      "headroom_left": 0.272727,
+      "wall_s_uncached": 13.34
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "fusion+rerank",
+      "candidate_depth": 100,
+      "recall@5": 0.227273,
+      "recall@10": 0.318182,
+      "mrr@5": 0.25303,
+      "pool_ceiling_recall": 0.5,
+      "headroom_left": 0.272727,
+      "wall_s_uncached": 0.0
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "dense+rerank",
+      "candidate_depth": 10,
+      "recall@5": 0.090909,
+      "recall@10": 0.090909,
+      "mrr@5": 0.077273,
+      "pool_ceiling_recall": 0.090909,
+      "headroom_left": 0.0,
+      "wall_s_uncached": 0.0
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "dense+rerank",
+      "candidate_depth": 25,
+      "recall@5": 0.181818,
+      "recall@10": 0.227273,
+      "mrr@5": 0.107576,
+      "pool_ceiling_recall": 0.227273,
+      "headroom_left": 0.045455,
+      "wall_s_uncached": 0.0
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "dense+rerank",
+      "candidate_depth": 50,
+      "recall@5": 0.181818,
+      "recall@10": 0.272727,
+      "mrr@5": 0.107576,
+      "pool_ceiling_recall": 0.318182,
+      "headroom_left": 0.136364,
+      "wall_s_uncached": 14.36
+    },
+    {
+      "reranker": "minilm_l6",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "strategy": "dense+rerank",
+      "candidate_depth": 100,
+      "recall@5": 0.272727,
+      "recall@10": 0.363636,
+      "mrr@5": 0.160606,
+      "pool_ceiling_recall": 0.545455,
+      "headroom_left": 0.272727,
+      "wall_s_uncached": 28.26
+    }
+  ],
+  "rerank_fixed": {
+    "rrf_k": 20,
+    "pool_depth": 25
+  },
+  "rerankers_compared": {
+    "bge_base": {
+      "model_id": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+      "max_length": 512
+    },
+    "minilm_l6": {
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "max_length": 512
+    }
+  }
+}

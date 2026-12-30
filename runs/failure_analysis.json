@@ -1,0 +1,209 @@
+{
+  "baseline": {
+    "arm": "A_dense",
+    "run": "20260921T191025Z_A_dense_dev_1e3a4b3a88a8",
+    "misses": 21,
+    "counts": {
+      "chunk_truncation": 0,
+      "multi_passage_shortfall": 1,
+      "ranked_out": 1,
+      "version_confusion": 19,
+      "distractor_win": 0,
+      "vocabulary_mismatch": 0,
+      "bad_label": 0
+    },
+    "detail": [
+      {
+        "item_id": "q-002",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2021', 'algt-10k-fy2023'] instead of ['algt-10k-fy2020']"
+      },
+      {
+        "item_id": "q-003",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2020', 'algt-10k-fy2021', 'algt-10k-fy2022'] instead of ['algt-10k-fy2019']"
+      },
+      {
+        "item_id": "q-010",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2021', 'jblu-10k-fy2022'] instead of ['jblu-10k-fy2023']"
+      },
+      {
+        "item_id": "q-013",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2020', 'jblu-10k-fy2021', 'jblu-10k-fy2022'] instead of ['jblu-10k-fy2019']"
+      },
+      {
+        "item_id": "q-014",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2019', 'jblu-10k-fy2021', 'jblu-10k-fy2022'] instead of ['jblu-10k-fy2020']"
+      },
+      {
+        "item_id": "q-015",
+        "tag": "version_confusion",
+        "why": "retrieved ['alk-10k-fy2021', 'alk-10k-fy2022'] instead of ['alk-10k-fy2023']"
+      },
+      {
+        "item_id": "q-016",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2021', 'jblu-10k-fy2023'] instead of ['jblu-10k-fy2022']"
+      },
+      {
+        "item_id": "q-017",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2019', 'algt-10k-fy2020', 'algt-10k-fy2022'] instead of ['algt-10k-fy2021']"
+      },
+      {
+        "item_id": "q-031",
+        "tag": "version_confusion",
+        "why": "retrieved ['alk-10k-fy2019', 'alk-10k-fy2020', 'alk-10k-fy2021'] instead of ['alk-10k-fy2023']"
+      },
+      {
+        "item_id": "q-033",
+        "tag": "version_confusion",
+        "why": "retrieved ['alk-10k-fy2022', 'alk-10k-fy2023'] instead of ['alk-10k-fy2021']"
+      },
+      {
+        "item_id": "q-036",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2021', 'jblu-10k-fy2023'] instead of ['jblu-10k-fy2020']"
+      },
+      {
+        "item_id": "q-037",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2021', 'jblu-10k-fy2023'] instead of ['jblu-10k-fy2022']"
+      },
+      {
+        "item_id": "q-039",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2019', 'algt-10k-fy2020', 'algt-10k-fy2021'] instead of ['algt-10k-fy2023']"
+      },
+      {
+        "item_id": "q-045",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2020', 'jblu-10k-fy2021', 'jblu-10k-fy2022'] instead of ['jblu-10k-fy2019']"
+      },
+      {
+        "item_id": "q-047",
+        "tag": "multi_passage_shortfall",
+        "why": "1 of 2 required spans retrieved"
+      },
+      {
+        "item_id": "q-050",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2019', 'algt-10k-fy2021', 'algt-10k-fy2022'] instead of ['algt-10k-fy2023']"
+      },
+      {
+        "item_id": "q-052",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2021', 'algt-10k-fy2022', 'algt-10k-fy2023'] instead of ['algt-10k-fy2019']"
+      },
+      {
+        "item_id": "q-055",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2019', 'jblu-10k-fy2021', 'jblu-10k-fy2022'] instead of ['jblu-10k-fy2023']"
+      },
+      {
+        "item_id": "q-056",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2020', 'algt-10k-fy2021', 'algt-10k-fy2022'] instead of ['algt-10k-fy2019']"
+      },
+      {
+        "item_id": "q-057",
+        "tag": "ranked_out",
+        "why": "gold in pool at rank 7 but k=5"
+      },
+      {
+        "item_id": "q-071",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2022', 'jblu-10k-fy2023'] instead of ['jblu-10k-fy2021']"
+      }
+    ]
+  },
+  "treatment": {
+    "arm": "D_fusion_rerank",
+    "run": "20260921T223100Z_D_fusion_rerank_dev_a9e7bb1448ac",
+    "misses": 14,
+    "counts": {
+      "chunk_truncation": 0,
+      "multi_passage_shortfall": 2,
+      "ranked_out": 4,
+      "version_confusion": 8,
+      "distractor_win": 0,
+      "vocabulary_mismatch": 0,
+      "bad_label": 0
+    },
+    "detail": [
+      {
+        "item_id": "q-002",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2019', 'algt-10k-fy2021', 'algt-10k-fy2022'] instead of ['algt-10k-fy2020']"
+      },
+      {
+        "item_id": "q-003",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2020', 'algt-10k-fy2021', 'algt-10k-fy2022'] instead of ['algt-10k-fy2019']"
+      },
+      {
+        "item_id": "q-010",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2022'] instead of ['jblu-10k-fy2023']"
+      },
+      {
+        "item_id": "q-014",
+        "tag": "ranked_out",
+        "why": "gold in pool at rank 16 but k=5"
+      },
+      {
+        "item_id": "q-015",
+        "tag": "version_confusion",
+        "why": "retrieved ['alk-10k-fy2019', 'alk-10k-fy2022'] instead of ['alk-10k-fy2023']"
+      },
+      {
+        "item_id": "q-016",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2021'] instead of ['jblu-10k-fy2022']"
+      },
+      {
+        "item_id": "q-031",
+        "tag": "ranked_out",
+        "why": "gold in pool at rank 18 but k=5"
+      },
+      {
+        "item_id": "q-036",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2019', 'jblu-10k-fy2021', 'jblu-10k-fy2023'] instead of ['jblu-10k-fy2020']"
+      },
+      {
+        "item_id": "q-037",
+        "tag": "version_confusion",
+        "why": "retrieved ['jblu-10k-fy2021', 'jblu-10k-fy2023'] instead of ['jblu-10k-fy2022']"
+      },
+      {
+        "item_id": "q-045",
+        "tag": "ranked_out",
+        "why": "gold in pool at rank 12 but k=5"
+      },
+      {
+        "item_id": "q-047",
+        "tag": "multi_passage_shortfall",
+        "why": "1 of 2 required spans retrieved"
+      },
+      {
+        "item_id": "q-052",
+        "tag": "multi_passage_shortfall",
+        "why": "1 of 2 required spans retrieved"
+      },
+      {
+        "item_id": "q-056",
+        "tag": "version_confusion",
+        "why": "retrieved ['algt-10k-fy2020', 'algt-10k-fy2021', 'algt-10k-fy2022'] instead of ['algt-10k-fy2019']"
+      },
+      {
+        "item_id": "q-071",
+        "tag": "ranked_out",
+        "why": "gold in pool at rank 15 but k=5"
+      }
+    ]
+  }
+}

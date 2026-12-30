@@ -1,0 +1,10 @@
+name: E_dense_rerank
+description: >
+  Dense to a deep candidate pool, then cross-encoder reranked -- no fusion.
+  The arm most projects skip. If E matches D, fusion is dead weight once
+  reranking exists, and the honest conclusion is to drop it.
+use_dense: true
+use_sparse: false
+fusion: none
+candidate_depth: 50 # held equal to D so only the fusion step differs
+rerank: true

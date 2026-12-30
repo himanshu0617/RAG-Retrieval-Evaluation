@@ -1,0 +1,2836 @@
+[
+  {
+    "answer": "Nearly 8,000 employees",
+    "candidate_id": "c-001",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 12454,
+        "start": 12391
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0588,
+    "note": "",
+    "question": "How many new workers did Alaska Air Group hire during the 2022 fiscal year?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2022"
+    ],
+    "source_preview": "In 2022, we hired nearly 8,000 employees to support our growth.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "5 %",
+    "candidate_id": "c-002",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 19590,
+        "start": 19555
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1333,
+    "note": "human: could not determine",
+    "question": "What percentage of Alaska Air Group's total revenue came from cargo and other sources in 2020?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "Cargo and other 5 % 3 % 2 % 2 % 3 %",
+    "status": "unsure",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "August 2021",
+    "candidate_id": "c-003",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 55655,
+        "start": 55540
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0556,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "When did Allegiant resume building its Florida resort project after pausing it for the pandemic?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "We recommenced construction on the Resort in August 2021 and commenced the golf course renovation in November 2021.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "20 bases",
+    "candidate_id": "c-004",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 16479,
+        "start": 16326
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1154,
+    "note": "",
+    "question": "How many total bases did Allegiant Travel have, including future ones mentioned, as of early 2021?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "Our 20 bases (including Des Moines starting in July 2021) provide us the flexibility to redeploy capacity to best match demand trends around the country.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "127 cities",
+    "candidate_id": "c-005",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 10097,
+        "start": 10029
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0833,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How many cities were being served by Allegiant according to their 2019 report?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2019"
+    ],
+    "source_preview": "As of that date, we were selling travel on 521 routes to 127 cities.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "They sell tickets exclusively through direct channels to travelers rather than using various intermediaries.",
+    "candidate_id": "c-006",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 15794,
+        "start": 15713
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "How does Allegiant Travel distribute its tickets to customers as of 2022?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2022"
+    ],
+    "source_preview": "Distribution: Sell through various intermediaries Sell only directly to travelers",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Customer email",
+    "candidate_id": "c-007",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 33211,
+        "start": 33053
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1786,
+    "note": "",
+    "question": "What primary communication channel does Allegiant Travel use to market products cost-effectively using customer data collected from direct bookings in 2023?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2023"
+    ],
+    "source_preview": "In addition to helping us better understand our customers, we utilize data such as customer email to market our products and services in a cost-effective way.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "July 5, 2023",
+    "candidate_id": "c-008",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 35382,
+        "start": 35196
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.08,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "When did JetBlue announce that it would not appeal the court ruling regarding its partnership with American Airlines?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "On July 5, 2023, we announced that we do not plan to appeal the court\u2019s determination that the NEA cannot continue as currently crafted, and instead had initiated a wind down of the NEA.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "5%",
+    "candidate_id": "c-009",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 49495,
+        "start": 49280
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What is JetBlue's ownership stake percentage as a minority investor in JFK Millennium Partner LLC?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "JetBlue became a minority investor with a 5% interest in JMP in exchange for providing a letter of credit in the amount of $65 million to join our partners in financing, developing, and operating the new Terminal 6.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Mileage Plan TM",
+    "candidate_id": "c-010",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 29765,
+        "start": 29579
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.037,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What is the name of Alaska Air Group's loyalty program as mentioned in their 2019 report?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2019"
+    ],
+    "source_preview": "giving our Mileage Plan TM program a competitive advantage because of our partnership with both unaffiliated international carriers and carriers from all three major worldwide alliances;",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "2020",
+    "candidate_id": "c-011",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 34107,
+        "start": 33904
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1111,
+    "note": "",
+    "question": "In what year did the COVID-19 pandemic begin, according to JetBlue's 2021 annual report?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "Historically, our cost structure has allowed us to price fares lower than many of our competitors and was a principal reason for our profitable growth prior to the onset of the COVID-19 pandemic in 2020.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "5,074",
+    "candidate_id": "c-012",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 61726,
+        "start": 61612
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.25,
+    "note": "",
+    "question": "How many part-time staff members did JetBlue have on average during the 2019 fiscal year?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "For the year ended December 31, 2019 , we employed an average of 16,495 full-time and 5,074 part-time crewmembers.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "2023",
+    "candidate_id": "c-013",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 10708,
+        "start": 10590
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2632,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "By what year does Alaska Air Group plan to completely retire its Airbus A320 aircraft from the operating fleet?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "The new 737-9 aircraft replace the aging Airbus A320 aircraft, which will be retired from the operating fleet by 2023.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "26,043 active employees",
+    "candidate_id": "c-014",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 48573,
+        "start": 48442
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.16,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How many total active workers did Alaska Air Group have at the end of fiscal year 2023?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2023"
+    ],
+    "source_preview": "As of December 31, 2023, we employed 26,043 active employees (20,144 at Alaska, 3,208 at Horizon, and 2,691 at McGee Air Services).",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Approximately $6.7 million per day",
+    "candidate_id": "c-015",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 82470,
+        "start": 82190
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2069,
+    "note": "",
+    "question": "What was JetBlue's average daily cash burn in the fourth quarter of 2020?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "While we lowered our cash burn from an average of approximately $18 million per day at the end of March 2020 to approximately $ 6.7 million per day in in the fourth quarter ended December 31, 2020, we may not be able to continue to reduce cash burn at the same rate in the future.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "5G wireless service",
+    "candidate_id": "c-016",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 93329,
+        "start": 93153
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.3,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What emerging wireless technology rollout does Alaska Air Group monitor for potential disruptive impacts on operations as of 2021?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "We continue to monitor emerging technologies, including technologies which may have disruptive impacts which are out of our control, such as the rollout of 5G wireless service.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "secured debt, lease financing, or cash from operations",
+    "candidate_id": "c-017",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 166911,
+        "start": 166799
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.05,
+    "note": "",
+    "question": "What methods does JetBlue usually use to pay for new aircraft in fiscal year 2023?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "We typically finance our aircraft through either secured debt, lease financing, or through cash from operations.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "$150.48",
+    "candidate_id": "c-018",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 100610,
+        "start": 100581
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0625,
+    "note": "",
+    "question": "What was the average price paid per share for common stock buybacks in October 2019 by Allegiant Travel?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2019"
+    ],
+    "source_preview": "October\n\n139\n\n$\n\n150.48\n\nNone",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "12.7 years",
+    "candidate_id": "c-019",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 106092,
+        "start": 105736
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1562,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What was the average age of Alaska Air Group's Q400 aircraft at the end of fiscal year 2020?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "As of December 31, 2020, the average age of our NextGen aircraft (B737-700, -800, -900, -900ERs) was approximately 9.9 years, the average age of our operating A320 and A321neo aircraft was approximately 7.2 years, the average age of our owned E175 aircraft was approximately 2.6 years, and the average age of our Q400 aircraft was approximately 12.7 years.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "2023",
+    "candidate_id": "c-020",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 132044,
+        "start": 131940
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2632,
+    "note": "",
+    "question": "What year does the lease for JetBlue's corporate offices in New York expire according to their 2019 annual report?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "Our primary corporate offices are located in Long Island City, New York with our lease expiring in 2023.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "An environmental disaster",
+    "candidate_id": "c-021",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 144221,
+        "start": 143967
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1333,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What kind of natural or ecological event does JetBlue warn could negatively impact travel to destination cities in fiscal year 2020?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "Similarly, if an environmental disaster were to occur and adversely impact any of our destination cities, travel behavior could be affected and in turn, could materially adversely impact our business, operating results, liquidity and financial condition.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Hawaiian Holdings Inc.",
+    "candidate_id": "c-022",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 113886,
+        "start": 113841
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0667,
+    "note": "",
+    "question": "What company is Alaska Air Group planning to acquire in its pending transaction mentioned in the 2023 report?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2023"
+    ],
+    "source_preview": "PENDING ACQUISITION OF HAWAIIAN HOLDINGS INC.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Approximately $7.8 billion",
+    "candidate_id": "c-023",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 175018,
+        "start": 174777
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0571,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How much money did JetBlue commit to spending on new aircraft purchases as of the end of fiscal year 2022?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "As of December 31, 2022, we had commitments of approximately $7.8 billion to purchase 148 additional aircraft and related flight equipment through 2027, including estimated amounts for contractual price escalations and pre-delivery deposits.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "25 percent",
+    "candidate_id": "c-024",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 71074,
+        "start": 70714
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1892,
+    "note": "",
+    "question": "What is the maximum allowed percentage of voting stock that non-U.S. citizens can own or control for Allegiant Travel in 2021?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "This means we must be under the actual control of U.S. citizens and we must satisfy certain other requirements, including that our president/chief executive officer and at least two-thirds of our board of directors and other managing officers are U.S. citizens, and that not more than 25 percent of our voting stock is owned or controlled by non-U.S. citizens.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "$184 million",
+    "candidate_id": "c-025",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 68812,
+        "start": 68721
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1765,
+    "note": "",
+    "question": "What was the net loss reported by Allegiant Travel for the 2020 fiscal year due to the pandemic?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "As a result, we incurred a net loss of $184 million in 2020, our first net loss since 2002.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "FAA",
+    "candidate_id": "c-026",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 118857,
+        "start": 118656
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1724,
+    "note": "",
+    "question": "What specific federal agency has issued recent directives regarding aircraft maintenance and operation that led to major expenses for Allegiant Travel in 2023?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2023"
+    ],
+    "source_preview": "In the last several years, the FAA has issued a number of directives and other regulations relating to the maintenance and operation of aircraft that have required us to incur significant expenditures.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "It increases the company's exposure to cyberattacks and could compromise financial or operational systems.",
+    "candidate_id": "c-027",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 97668,
+        "start": 97467
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1667,
+    "note": "",
+    "question": "What operational vulnerability does Alaska Air Group attribute to office employees continuing to work from home in 2022?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2022"
+    ],
+    "source_preview": "Further, a significant portion of our office employees have maintained remote work arrangements, which increases our exposure to cyberattacks, and could compromise our financial or operational systems.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Between October and April",
+    "candidate_id": "c-028",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 116595,
+        "start": 116366
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.25,
+    "note": "",
+    "question": "During which months does JetBlue experience high vacation and leisure demand on its Florida routes in fiscal year 2021?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "We expect our quarterly operating results to fluctuate due to seasonality including high vacation and leisure demand generally occurring on our Florida routes between October and April and on our western routes during the summer.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Approximately $78 million",
+    "candidate_id": "c-029",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 105150,
+        "start": 105010
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.4583,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What was the total monetary amount of the final judgment entered against Virgin America and Alaska Airlines in February 2019 regarding the flight attendant class action lawsuit?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "alk-10k-fy2019"
+    ],
+    "source_preview": "On February 4, 2019, the Court entered final judgment against Virgin America and Alaska Airlines in the amount of approximately $78 million.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "25.0 percent",
+    "candidate_id": "c-030",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 84783,
+        "start": 84657
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2381,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What percentage of total operating costs were made up by labor expenses for Allegiant Travel in 2022?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2022"
+    ],
+    "source_preview": "Labor costs constituted approximately 25.0 percent of our total operating costs in 2022, our second largest expense line item.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "16.4 years",
+    "candidate_id": "c-031",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 121295,
+        "start": 121266
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1111,
+    "note": "",
+    "question": "What is the average age of the Airbus A319 aircraft in Allegiant Travel's fleet for fiscal year 2021?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "Airbus A319 35 156 15-18 16.4",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Nearly 8,000 employees",
+    "candidate_id": "c-032",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 12454,
+        "start": 12391
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0625,
+    "note": "",
+    "question": "How many workers did Alaska Air Group hire during the 2022 fiscal year?",
+    "source_chunk_ids": [
+      "alk-10k-fy2022::00008"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2022"
+    ],
+    "source_preview": "In 2022, we hired nearly 8,000 employees to support our growth.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "5%",
+    "candidate_id": "c-033",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 19590,
+        "start": 19555
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1176,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What percentage of Alaska Air Group's total revenue came from cargo and other sources in fiscal year 2020?",
+    "source_chunk_ids": [
+      "alk-10k-fy2020::00014"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "Cargo and other 5 % 3 % 2 % 2 % 3 %",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "lookup"
+  },
+  {
+    "answer": "Allegiant resumed construction on the Sunseeker Resort in August 2021 after it was previously paused, secured a financing agreement of up to $350 million with Castlelake affiliates in October 2021, and restarted the nearby golf course renovations in November 2021.",
+    "candidate_id": "c-034",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 55808,
+        "start": 55540
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0588,
+    "note": "",
+    "question": "What is the timeline for the construction and financing of Allegiant's hotel and vacation property project in Florida during 2021?",
+    "source_chunk_ids": [
+      "algt-10k-fy2021::00041"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "We recommenced construction on the Resort in August 2021 and commenced the golf course renovation in November 2021. In October 2021, we entered into a credit agreement with affiliates of Castlelake L.P. to finance up to $350 million of the remaining construction cost.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Allegiant Travel had 20 operational bases, which included Des Moines starting in July 2021.",
+    "candidate_id": "c-035",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 16479,
+        "start": 16326
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0385,
+    "note": "",
+    "question": "How many total operational hubs did Allegiant Travel have scheduled by mid-2021?",
+    "source_chunk_ids": [
+      "algt-10k-fy2020::00011"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "Our 20 bases (including Des Moines starting in July 2021) provide us the flexibility to redeploy capacity to best match demand trends around the country.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Allegiant Travel generates income from non-airline operations such as resort-affiliated golf courses and family entertainment centers, which is classified as other revenue.",
+    "candidate_id": "c-036",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 11640,
+        "start": 11428
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: gold span does not answer the question: The passage discusses other revenue sources like golf courses and family entertainment centers, but does not mention the hospitality and leisure properties oper",
+    "question": "What kind of income is generated from the hospitality and leisure properties operated by Allegiant Travel in 2019?",
+    "source_chunk_ids": [
+      "algt-10k-fy2019::00008"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2019"
+    ],
+    "source_preview": "Other revenue. We generate revenue from our non-airline activities including our Sunseeker Resort related golf course, family entertainment centers, and our management solution to golf courses around the country.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Allegiant Travel distributes its tickets exclusively through direct sales to passengers rather than utilizing intermediaries.",
+    "candidate_id": "c-037",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 15794,
+        "start": 15713
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: gold span does not answer the question: The passage states that they sell only directly to travelers, but does not explain how they market their tickets to avoid third-party sellers.",
+    "question": "How does Allegiant Travel market its flight tickets to avoid using third-party ticket sellers in 2022?",
+    "source_chunk_ids": [
+      "algt-10k-fy2022::00011"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2022"
+    ],
+    "source_preview": "Distribution: Sell through various intermediaries Sell only directly to travelers",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Allegiant avoids third-party reservation system fees and creates upselling avenues through its digital booking channels.",
+    "candidate_id": "c-038",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 32562,
+        "start": 32364
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: gold span does not answer the question: The passage does not mention Allegiant by name or discuss decreasing booking expenses as of 2023.",
+    "question": "How does Allegiant leverage digital booking tools to increase auxiliary income streams and decrease booking expenses as of 2023?",
+    "source_chunk_ids": [
+      "algt-10k-fy2023::00023"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2023"
+    ],
+    "source_preview": "ts in significant cost savings by avoiding fees associated with GDS. It also enables a variety of added revenue opportunities with direct \u201cone-stop\u201d shopping solutions and managed product offerings.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "JetBlue announced on July 5, 2023, that it would not appeal the court's decision regarding the partnership and began winding it down.",
+    "candidate_id": "c-039",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 35382,
+        "start": 35196
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "When did JetBlue decide against challenging the judicial ruling that blocked its regional carrier partnership?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2023::00025"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "On July 5, 2023, we announced that we do not plan to appeal the court\u2019s determination that the NEA cannot continue as currently crafted, and instead had initiated a wind down of the NEA.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "JetBlue provided a $65 million letter of credit to acquire a minority 5% ownership stake in the development partnership.",
+    "candidate_id": "c-040",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 49495,
+        "start": 49280
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0968,
+    "note": "",
+    "question": "What financial commitment did JetBlue make in late 2022 to participate in the new airport terminal project at JFK?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2022::00034"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "JetBlue became a minority investor with a 5% interest in JMP in exchange for providing a letter of credit in the amount of $65 million to join our partners in financing, developing, and operating the new Terminal 6.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "The partnerships give the loyalty program a competitive advantage through relationships with both independent foreign airlines and members of major global alliances, while also allowing partner frequent flyer members to earn credits on Alaska flights.",
+    "candidate_id": "c-041",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 30025,
+        "start": 29579
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.08,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How do cooperative commercial partnerships with other carriers benefit Alaska Air Group's loyalty program according to their 2019 report?",
+    "source_chunk_ids": [
+      "alk-10k-fy2019::00020"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2019"
+    ],
+    "source_preview": "giving our Mileage Plan TM program a competitive advantage because of our partnership with both unaffiliated international carriers and carriers from all three major worldwide alliances;\n\n\u2022 giving us access to more connecting traffic from other airlines; and\n\n\u2022 providing members of our alliance partners\u2019 frequent flyer programs an opportunity to travel on Alaska and our regional partners while ear",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "JetBlue's historical cost advantage over competitors was driven by high aircraft utilization, new and efficient aircraft, relatively low distribution costs, and a productive workforce.",
+    "candidate_id": "c-042",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 34313,
+        "start": 34108
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0345,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What factors gave JetBlue a financial edge over rivals before the 2020 health crisis?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2021::00026"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "Our cost advantage relative to some of our competitors was due to, among other factors, high aircraft utilization, new and efficient aircraft, relatively low distribution costs, and a productive workforce.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "At the end of 2019, JetBlue had six Crewmember Resource Groups (CRGs) in place.",
+    "candidate_id": "c-043",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 62267,
+        "start": 62099
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.087,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "At JetBlue, how many employee affinity networks existed as of late 2019?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2019::00046"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "At the end of 2019 , we had six CRGs in place: JetPride, Women in Flight, Vets in Blue, Blue Conexi\u00f3n, the JetBlue African Diaspora Experience (JADE) and Blue Aviasian.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Alaska Air Group replaced its retiring Airbus A320 aircraft with new Boeing 737-9 aircraft starting in 2021.",
+    "candidate_id": "c-044",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 10708,
+        "start": 10590
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.125,
+    "note": "auto: gold span does not answer the question: The passage mentions the 737-9 aircraft replacing the Airbus fleet, but it does not state the manufacturer name Boeing.",
+    "question": "What manufacturer supplied the new single-aisle jets that replaced the phased-out Airbus fleet for Alaska Air Group in 2021?",
+    "source_chunk_ids": [
+      "alk-10k-fy2021::00007"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "The new 737-9 aircraft replace the aging Airbus A320 aircraft, which will be retired from the operating fleet by 2023.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "At the end of 2023, the company had a total of 26,043 active staff members distributed among its primary airline and subsidiary operations.",
+    "candidate_id": "c-045",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 48573,
+        "start": 48442
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1071,
+    "note": "",
+    "question": "How many total staff members did Alaska Air Group have across all its operating units at the close of 2023?",
+    "source_chunk_ids": [
+      "alk-10k-fy2023::00037"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2023"
+    ],
+    "source_preview": "As of December 31, 2023, we employed 26,043 active employees (20,144 at Alaska, 3,208 at Horizon, and 2,691 at McGee Air Services).",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "JetBlue reduced its average cash burn to approximately $6.7 million per day in the fourth quarter of 2020.",
+    "candidate_id": "c-046",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 82470,
+        "start": 82190
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0938,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How much daily cash drain did JetBlue manage to achieve by the final quarter of 2020?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2020::00061"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "While we lowered our cash burn from an average of approximately $18 million per day at the end of March 2020 to approximately $ 6.7 million per day in in the fourth quarter ended December 31, 2020, we may not be able to continue to reduce cash burn at the same rate in the future.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Alaska Air was monitoring the rollout of 5G wireless service as an emerging technology with potential disruptive impacts.",
+    "candidate_id": "c-047",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 93329,
+        "start": 93153
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0476,
+    "note": "",
+    "question": "What new wireless standard was Alaska Air monitoring in 2021 as a potential disruption?",
+    "source_chunk_ids": [
+      "alk-10k-fy2021::00069"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "We continue to monitor emerging technologies, including technologies which may have disruptive impacts which are out of our control, such as the rollout of 5G wireless service.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "The company's available cash and short-term financial flexibility could suffer if credit card handlers start demanding substantial funds be held in reserve for ticket purchases.",
+    "candidate_id": "c-048",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 167687,
+        "start": 167492
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0645,
+    "note": "",
+    "question": "What might happen to JetBlue's cash reserves if card processors decide to hold back a large portion of ticket sales money in 2023?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2023::00128"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "Our liquidity could be adversely impacted in the event one or more of our credit card processors were to impose material reserve requirements for payments due to us from credit card transactions.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "At the end of the fourth quarter of 2019, Allegiant Travel had $85,277,000 remaining under its board-authorized open market share repurchase program.",
+    "candidate_id": "c-049",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 101214,
+        "start": 101053
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1739,
+    "note": "auto: gold span does not answer the question: The passage explains what the metric represents but does not state the actual dollar amount remaining.",
+    "question": "How much unused budget remained authorized for open market stock buybacks by Allegiant Travel at the close of 2019?",
+    "source_chunk_ids": [
+      "algt-10k-fy2019::00072"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2019"
+    ],
+    "source_preview": "(2)\n\nRepresents the remaining dollar amount of open market purchases of our common stock which has been authorized by the Board under a share repurchase program.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "The average age of the Q400 aircraft was approximately 12.7 years as of December 31, 2020.",
+    "candidate_id": "c-050",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 106092,
+        "start": 106022
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2,
+    "note": "",
+    "question": "What was the average age of Alaska Air's turboprop Q400 planes at the close of 2020?",
+    "source_chunk_ids": [
+      "alk-10k-fy2020::00080"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "and the average age of our Q400 aircraft was approximately 12.7 years.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "JetBlue's primary corporate offices in Long Island City, New York are leased through the year 2023.",
+    "candidate_id": "c-051",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 132044,
+        "start": 131940
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2222,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What is the expiration year for JetBlue's main corporate headquarters office lease in New York?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2019::00100"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "Our primary corporate offices are located in Long Island City, New York with our lease expiring in 2023.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "An environmental disaster affecting destination cities could alter travel patterns and subsequently cause significant harm to the airline's financial performance, operations, and general economic standing.",
+    "candidate_id": "c-052",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 144221,
+        "start": 143967
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0323,
+    "note": "",
+    "question": "What potential negative effects on JetBlue's business does the company associate with catastrophic natural events in 2020?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2020::00109"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "Similarly, if an environmental disaster were to occur and adversely impact any of our destination cities, travel behavior could be affected and in turn, could materially adversely impact our business, operating results, liquidity and financial condition.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Stockholders who bring a claim in the Court of Chancery of the State of Delaware could face additional litigation costs in pursuing the claim, particularly if they do not reside near Delaware.",
+    "candidate_id": "c-053",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 113547,
+        "start": 113328
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0741,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What potential hurdles might investors face regarding legal expenses if they sue Alaska Air Group in Delaware?",
+    "source_chunk_ids": [
+      "alk-10k-fy2023::00084"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2023"
+    ],
+    "source_preview": "In addition, stockholders who do bring a claim in the Court of Chancery of the State of Delaware could face additional litigation costs in pursuing any such claim, particularly if they do not reside in or near Delaware.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "As of December 31, 2022, JetBlue had commitments of approximately $7.8 billion to purchase 148 additional aircraft and related flight equipment through 2027.",
+    "candidate_id": "c-054",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 175018,
+        "start": 174777
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0556,
+    "note": "",
+    "question": "What is the total dollar amount JetBlue committed to spending on new planes and related gear as of late 2022?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2022::00132"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "As of December 31, 2022, we had commitments of approximately $7.8 billion to purchase 148 additional aircraft and related flight equipment through 2027, including estimated amounts for contractual price escalations and pre-delivery deposits.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "Foreign nationals are restricted from owning or controlling more than 25 percent of the voting stock.",
+    "candidate_id": "c-055",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 71074,
+        "start": 70985
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0455,
+    "note": "",
+    "question": "What is the maximum allowed percentage of voting shares that foreign nationals can hold in Allegiant Travel during 2021?",
+    "source_chunk_ids": [
+      "algt-10k-fy2021::00053"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "not more than 25 percent of our voting stock is owned or controlled by non-U.S. citizens.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "paraphrase"
+  },
+  {
+    "answer": "In 2020, Allegiant Travel suffered a net loss of $184 million due to the pandemic and recorded non-cash impairment charges on the long-lived assets of subsidiaries including the Sunseeker Resort and Allegiant Nonstop family entertainment centers.",
+    "candidate_id": "c-056",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 68812,
+        "start": 68721
+      },
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 145520,
+        "start": 145049
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1356,
+    "note": "auto: gold span does not answer the question: The passage mentions that impairment charges were taken on subsidiaries like Sunseeker Resort, but it does not explain how the financial losses and charges affe",
+    "question": "How did Allegiant Travel's financial losses and non-cash asset impairment charges during the 2020 pandemic affect its resort and family entertainment subsidiaries?",
+    "source_chunk_ids": [
+      "algt-10k-fy2020::00051",
+      "algt-10k-fy2020::00104"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2020",
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "As a result, we incurred a net loss of $184 million in 2020, our first net loss since 2002. Special charges include non-cash impairment charges taken in 2020 on the long-lived assets of our subsidiaries including Sunseeker Resort, Allegiant Nonstop, Teesnap and on an investment in a third party as well as other charges specifically related to COVID-19 including the non-operating special charges re",
+    "status": "rejected",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "In 2023, Allegiant Travel established a pilot retention bonus accrued at 35 percent of current pay for a minimum of 85 pay credit hours per month (and 82 percent for first year first officers). Additionally, the airline noted that Federal Aviation Administration (FAA) directives and regulations regarding aircraft maintenance and operations have required it to incur significant expenditures.",
+    "candidate_id": "c-057",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 160220,
+        "start": 160044
+      },
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 118857,
+        "start": 118656
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1321,
+    "note": "",
+    "question": "What specific percentage and minimum monthly hours were established for Allegiant Travel's pilot retention bonus in 2023, and what regulatory agency's directives regarding aircraft maintenance have also driven up operational expenditures?",
+    "source_chunk_ids": [
+      "algt-10k-fy2023::00088",
+      "algt-10k-fy2023::00118"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2023",
+      "algt-10k-fy2023"
+    ],
+    "source_preview": "The amount being accrued is 35 percent of current pay for a minimum of 85 pay credit hours per month except for first year first officers for whom the percentage is 82 percent. In the last several years, the FAA has issued a number of directives and other regulations relating to the maintenance and operation of aircraft that have required us to incur significant expenditures.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "For fiscal year 2022, Alaska Air Group reported net income of $58 million and net cash provided by operating activities of $1,418 million.",
+    "candidate_id": "c-058",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 184838,
+        "start": 184807
+      },
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 185385,
+        "start": 185345
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.15,
+    "note": "auto: gold span does not answer the question: The passage provides the net income for 2022 but does not contain the net cash provided by operating activities.",
+    "question": "What was the amount of net income reported by Alaska Air Group for fiscal year 2022, and what was the net cash provided by its operating activities for that same year?",
+    "source_chunk_ids": [
+      "alk-10k-fy2022::00073",
+      "alk-10k-fy2022::00137"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2022",
+      "alk-10k-fy2022"
+    ],
+    "source_preview": "2022 net income \u2014 \u2014 \u2014 \u2014 \u2014 58 58 Net income (loss) $ 58 $ 478 $ ( 1,324 )",
+    "status": "rejected",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "JetBlue has $3.9 billion of debt and finance lease obligations at fixed interest rates in 2021, and its high vacation and leisure demand on Florida routes generally occurs between October and April.",
+    "candidate_id": "c-059",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 250921,
+        "start": 250770
+      },
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 116595,
+        "start": 116366
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1739,
+    "note": "",
+    "question": "How much debt does JetBlue have at fixed rates in 2021, and during what months does the airline experience peak leisure travel demand on its Florida routes?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2021::00088",
+      "jblu-10k-fy2021::00193"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2021",
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "The interest rate is fixed for $3.9 billion of our debt and finance lease obligations, with the remaining $0.1 billion ha ving floating interest rates. We expect our quarterly operating results to fluctuate due to seasonality including high vacation and leisure demand generally occurring on our Florida routes between October and April and on our western routes during the summer.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "In 2019, Alaska Air Group returned $248 million to shareholders, while the final judgment entered against Virgin America and Alaska Airlines in the flight attendant class action lawsuit was approximately $78 million.",
+    "candidate_id": "c-060",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 117466,
+        "start": 117404
+      },
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 105150,
+        "start": 105010
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2647,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "For Alaska Air Group in 2019, what was the total dollar amount of capital returned to shareholders, and what was the approximate financial liability amount from the final judgment entered against them in the flight attendant class action lawsuit?",
+    "source_chunk_ids": [
+      "alk-10k-fy2019::00077",
+      "alk-10k-fy2019::00086"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2019",
+      "alk-10k-fy2019"
+    ],
+    "source_preview": "Overall, we returned $248 million to shareholders during 2019. On February 4, 2019, the Court entered final judgment against Virgin America and Alaska Airlines in the amount of approximately $78 million.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "The two largest operating expense categories for Allegiant Travel in 2022 were aircraft fuel and labor (salaries and benefits), with labor costs representing approximately 25.0 percent of total operating costs.",
+    "candidate_id": "c-061",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 84783,
+        "start": 84657
+      },
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 149954,
+        "start": 149693
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1522,
+    "note": "auto: gold span does not answer the question: The passage only mentions the second largest expense category and does not state what the largest category was.",
+    "question": "For Allegiant Travel in 2022, what were the two largest operating expense categories, and what specific percentage of total operating costs did the second largest category represent?",
+    "source_chunk_ids": [
+      "algt-10k-fy2022::00063",
+      "algt-10k-fy2022::00110"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2022",
+      "algt-10k-fy2022"
+    ],
+    "source_preview": "Labor costs constituted approximately 25.0 percent of our total operating costs in 2022, our second largest expense line item. Salaries and benefits expense includes wages, salaries, and employee bonuses, sales commissions for in-flight personnel, as well as expenses associated with employee benefit plans, stock compensation expense related to equity grants, and employer payroll taxes.",
+    "status": "rejected",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "The credit card agreement expires in 2029, and the total aircraft count is 108.",
+    "candidate_id": "c-062",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 121351,
+        "start": 121333
+      },
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 209526,
+        "start": 209353
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1333,
+    "note": "",
+    "question": "For Allegiant Travel in fiscal year 2021, what is the expiration year of the credit card partner agreement that generates other revenue, and how many total aircraft are in the fleet?",
+    "source_chunk_ids": [
+      "algt-10k-fy2021::00091",
+      "algt-10k-fy2021::00153"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2021",
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "Total aircraft 108 The Allegiant World Mastercard\u00ae is issued by Bank of America through which arrangement points are sold and consideration is received under an agreement that expires in 2029.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "JetBlue received net proceeds of $259 million from the unsecured term loan under the CARES Act Payroll Support Program, and the ending balance for the Unsecured CARES Act Payroll Support Program loan at December 31, 2022, was also $259 million with a weighted average contractual interest rate of 2.0%.",
+    "candidate_id": "c-063",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 243911,
+        "start": 243728
+      },
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 336456,
+        "start": 336370
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2727,
+    "note": "",
+    "question": "For JetBlue in fiscal year 2022, what were the net proceeds received from the unsecured CARES Act Payroll Support Program financing, and what was the ending balance of that specific loan as of December 31, 2022?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2022::00181",
+      "jblu-10k-fy2022::00249"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2022",
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "\u2022 Net proceeds of $259 million and $19 million from the issuance of unsecured term loan and warrants, respectively, in connection with the Payroll Support Program under the CARES Act; Unsecured CARES Act Payroll Support Program loan, due through 2030 259 2.0 % 259 2.0 %",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "At the end of 2022, Allegiant had $380.6 million in variable-rate debt, and a hypothetical 100 basis point change in interest rates would have affected interest expense by approximately $8.2 million. Additionally, their Florida resort suffered damage from Hurricane Ian in September 2022\u2014specifically due to subcontractor cranes falling onto the buildings\u2014which pushed back the room selling date from May 2023 to October 2023.",
+    "candidate_id": "c-064",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 183058,
+        "start": 182903
+      },
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 149002,
+        "start": 148864
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.102,
+    "note": "auto: gold span does not answer the question: The passage does not state the impact of a 100 basis point interest rate change on interest expense.",
+    "question": "How did Allegiant Travel Company's variable-rate debt balance at the end of 2022 compare to the impact a 100 basis point interest rate change would have had on its interest expense, and what was the cause of its Florida resort's delayed opening that same year?",
+    "source_chunk_ids": [
+      "algt-10k-fy2022::00110",
+      "algt-10k-fy2022::00134"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2022",
+      "algt-10k-fy2022"
+    ],
+    "source_preview": "As of December 31, 2022, we had $380.6 million of variable-rate debt, including current maturities and without reduction for $4.6 million in related costs. Sunseeker Resort suffered damage from the Hurricane, to a large extent attributable to subcontractor cranes which fell onto the buildings.",
+    "status": "rejected",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "In 2021, Alaska brought back nine previously parked Airbus aircraft into service, and recorded a restructuring benefit of $10 million due to recalling pilots on incentive lines earlier than anticipated.",
+    "candidate_id": "c-065",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 203439,
+        "start": 203306
+      },
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 140485,
+        "start": 140296
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.093,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How many Airbus planes did Alaska Air Group bring back out of storage in 2021, and what financial benefit related to pilot restructuring was recorded that same year?",
+    "source_chunk_ids": [
+      "alk-10k-fy2021::00103",
+      "alk-10k-fy2021::00149"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2021",
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "Nine of these reactivated aircraft returned to the operating fleet in 2021, with three more expected to be reactivated in early 2022. We recorded a restructuring benefit of $10 million in 2021 primarily as a result of issuing recall notices to pilots on incentive lines for periods earlier than were previously anticipated.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "Alaska Air Group expected to return approximately $430 million to shareholders in 2020, and its credit facilities required maintaining a minimum unrestricted cash and marketable securities balance of $500 million as of December 31, 2019.",
+    "candidate_id": "c-066",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 117637,
+        "start": 117467
+      },
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 223375,
+        "start": 223237
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2895,
+    "note": "auto: gold span does not answer the question: The question asks for the 2019 planned capital return, but the passage only provides the expected figure for 2020.",
+    "question": "For Alaska Air Group in 2019, what was the planned total amount of capital returned to shareholders, and what was the required minimum balance of unrestricted cash and marketable securities to maintain financial covenants across its credit facilities?",
+    "source_chunk_ids": [
+      "alk-10k-fy2019::00086",
+      "alk-10k-fy2019::00160"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2019",
+      "alk-10k-fy2019"
+    ],
+    "source_preview": "We currently expect to increase capital returns to shareholders in 2020 to approximately $430 million, of which approximately $250 million will be from share repurchases. All three credit facilities have a requirement to maintain a minimum unrestricted cash and marketable securities balance of $ 500 million.",
+    "status": "rejected",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "Following the adoption of the lease standard, JetBlue's provisional tax benefit from the 2017 legislation for 2017 was increased to $564 million, while its loyalty program breakage rates used to estimate breakage revenue are evaluated annually.",
+    "candidate_id": "c-067",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 296622,
+        "start": 296486
+      },
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 199098,
+        "start": 199026
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1622,
+    "note": "",
+    "question": "For JetBlue's 2019 fiscal year, what was the total provisional benefit recognized from the 2017 tax legislation following the lease accounting standard adoption, and how does the company evaluate the breakage rates used for its loyalty program?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2019::00150",
+      "jblu-10k-fy2019::00221"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2019",
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "This adoption also increased our previously reported benefit from the enactment of The Act from $ 551 million to $ 564 million for 2017. Breakage rates used to estimate breakage revenue are evaluated annually.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "For fiscal year 2023, Alaska Air Group reported total passenger revenue of $9,526 million, and credit card and affinity partner receivables of $243 million.",
+    "candidate_id": "c-068",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 224728,
+        "start": 224681
+      },
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 225106,
+        "start": 224912
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2941,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "For Alaska Air Group in fiscal 2023, what was the total passenger revenue and what amount was recorded on the balance sheet for receivables due from credit card processors and the affinity credit card partner?",
+    "source_chunk_ids": [
+      "alk-10k-fy2023::00100",
+      "alk-10k-fy2023::00165"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2023",
+      "alk-10k-fy2023"
+    ],
+    "source_preview": "Total Passenger revenue $ 9,526 $ 8,808 $ 5,499 These credit card receivables and receivables from our affinity credit card partner represent $ 243 million and $ 201 million on the consolidated balance sheets as of December 31, 2023 and 2022.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "In fiscal year 2022, Alaska Air Group spent $1,797 million on purchases of marketable securities, and had a negative cash balance of $9 million in its disbursement accounts at December 31, 2022.",
+    "candidate_id": "c-069",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 186472,
+        "start": 186408
+      },
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 189428,
+        "start": 189157
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1951,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "For Alaska Air Group in fiscal year 2022, what was the total cash spent on purchasing marketable securities, and how much was the negative cash balance in disbursement accounts at the end of that year?",
+    "source_chunk_ids": [
+      "alk-10k-fy2022::00137",
+      "alk-10k-fy2022::00139"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2022",
+      "alk-10k-fy2022"
+    ],
+    "source_preview": "Purchases of marketable securities ( 1,797 ) ( 4,301 ) ( 2,962 ) The amount of the negative cash balance was $ 9 million and $ 7 million at December 31, 2022 and 2021, and is included in accounts payable, with the change in the balance during the year included in other financing activities in the consolidated statements of cash flows.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "At JetBlue in 2023, a cyber risk update was provided to the Audit Committee on a quarterly basis, and the new accounting standard requires income taxes paid to be disaggregated based on a quantitative threshold of 5% of total income taxes paid, net of refunds received.",
+    "candidate_id": "c-070",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 202478,
+        "start": 202264
+      },
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 314651,
+        "start": 314537
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2368,
+    "note": "",
+    "question": "For JetBlue in 2023, how often did the Audit Committee receive cyber risk updates, and what is the quantitative threshold for disaggregating income taxes paid under the new accounting standard?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2023::00155",
+      "jblu-10k-fy2023::00238"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2023",
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "A cyber risk update is provided on a quarterly basis to the Audit Committee, which has delegated authority from the Board for cybersecurity risk oversight, and reports are made to the full Board on an annual basis. The disaggregation is based on a quantitative threshold of 5% of total income taxes paid, net of refunds received.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "For 2020, Allegiant recognized $17.6 million in amortization expense for deferred engine major maintenance, and recorded non-cash impairment charges on long-lived assets of subsidiaries including Sunseeker Resort, as well as charges related to terminating the loan agreement intended to finance the resort's development.",
+    "candidate_id": "c-071",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 175681,
+        "start": 175493
+      },
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 145520,
+        "start": 145049
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What was the amortization expense for deferred engine maintenance for Allegiant in 2020, and what type of special charges related to non-airline initiatives like Sunseeker Resort were recorded in the same fiscal year?",
+    "source_chunk_ids": [
+      "algt-10k-fy2020::00104",
+      "algt-10k-fy2020::00127"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2020",
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "For the year ended December 31, 2020, the Company recognized $17.6 million of amortization expense for the cost of engine major maintenance as a component of depreciation and amortization. Special charges include non-cash impairment charges taken in 2020 on the long-lived assets of our subsidiaries including Sunseeker Resort, Allegiant Nonstop, Teesnap and on an investment in a third party as well",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "For Allegiant Travel in 2023, the retention bonus accrual was 35 percent of current pay for regular pilots and 82 percent for first year first officers, while the total payments made to extinguish six variable rate facilities secured by aircraft amounted to $207.8 million.",
+    "candidate_id": "c-072",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 160220,
+        "start": 160044
+      },
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 248318,
+        "start": 248158
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2857,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "For Allegiant Travel in 2023, what was the accrual percentage for pilot retention bonuses for regular pilots compared to first-year first officers, and what was the total dollar amount paid to extinguish variable rate facilities secured by aircraft during that same year?",
+    "source_chunk_ids": [
+      "algt-10k-fy2023::00118",
+      "algt-10k-fy2023::00182"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2023",
+      "algt-10k-fy2023"
+    ],
+    "source_preview": "The amount being accrued is 35 percent of current pay for a minimum of 85 pay credit hours per month except for first year first officers for whom the percentage is 82 percent. During the year ended December 31, 2023, the Company made a total of $ 207.8 million in payments to extinguish six variable rate facilities secured by aircraft.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "At the end of fiscal year 2020, Alaska Air Group held $3,346 million in total cash and marketable securities. The company accounts for ticket breakage by recording revenue for tickets expected to expire unused at the flight date, based on historical experience and other factors like program modifications.",
+    "candidate_id": "c-073",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 191909,
+        "start": 191861
+      },
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 232786,
+        "start": 232565
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1333,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What was the total amount of cash and marketable securities held by Alaska Air Group at the end of fiscal year 2020, and how does the company account for revenue from unused tickets that are anticipated to expire?",
+    "source_chunk_ids": [
+      "alk-10k-fy2020::00141",
+      "alk-10k-fy2020::00172"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2020",
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "Total cash and marketable securities 3,346 1,521 Passenger ticket breakage is recorded at the flight date using estimates made at the time of sale based on the Company\u2019s historical experience of expired tickets, and other facts such as program changes and modifications.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "JetBlue's daily cash burn for the three months ended December 31, 2020, was $6.7 million (with an adjusted decrease in cash of $618 million over 92 days). The maximum term length for bank loan indemnities covering regulatory changes is up to 15 years, while indemnities for foreign tax law changes in leases and mortgages match terms up to 20 years.",
+    "candidate_id": "c-074",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 246847,
+        "start": 246824
+      },
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 371374,
+        "start": 371310
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1852,
+    "note": "auto: gold span does not answer the question: The passage does not mention the foreign tax indemnity term length which goes up to 20 years.",
+    "question": "What was JetBlue's daily cash burn for the final quarter of 2020, and what is the maximum term length for the loan and lease indemnities associated with regulatory changes and foreign taxes?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2020::00181",
+      "jblu-10k-fy2020::00272"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2020",
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "Daily cash burn $ (6.7) These terms match the length of the related loan up to 15 years.",
+    "status": "rejected",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "In 2019, Allegiant Travel had $263,421 thousand in aircraft acquisition obligations under existing purchase agreements, and capitalized $18.4 million of costs for airframes major maintenance.",
+    "candidate_id": "c-075",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 139268,
+        "start": 139200
+      },
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 175886,
+        "start": 175694
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1579,
+    "note": "",
+    "question": "For Allegiant Travel in 2019, what were the total aircraft acquisition obligations under purchase agreements, and how much was capitalized for major maintenance of Airbus airframes?",
+    "source_chunk_ids": [
+      "algt-10k-fy2019::00099",
+      "algt-10k-fy2019::00124"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2019",
+      "algt-10k-fy2019"
+    ],
+    "source_preview": "Aircraft acquisition obligations (2)\n\n263,421\n\n204,521\n\n58,900\n\n\u2014\n\n\u2014 During 2019 and 2018 , the Company capitalized $ 18.4 million and $ 15.5 million of costs for airframes with associated amortization expense of $ 14.9 million and $ 8.0 million , respectively.",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "A 100 basis point increase in interest rates for 2022 compared to 2021 would increase JetBlue's interest expense by approximately $1 million, while payments for their primary co-branded credit card partner contract to sell loyalty points are typically due on a monthly basis.",
+    "candidate_id": "c-076",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 251081,
+        "start": 250922
+      },
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 291717,
+        "start": 291560
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1333,
+    "note": "",
+    "question": "For JetBlue in fiscal year 2021, what was the estimated impact on interest expense from a 100 basis point increase, and what is the typical payment schedule for their most significant loyalty program partner contract?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2021::00193",
+      "jblu-10k-fy2021::00223"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2021",
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "If interest rates were on average 100 basis points higher in 2022 than they were during 2021, our interest expense would increase by approximatel y $1 million. Payments are typically due monthly based on the volume of points sold during the period, and the terms of our contracts are generally from one to ten years .",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "Payments from partners for points are typically due monthly based on the volume sold with contract terms generally lasting one to ten years, and the Payroll Support Program agreement with the US Treasury is designated as Exhibit 10.47.",
+    "candidate_id": "c-077",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 291717,
+        "start": 291560
+      },
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 451800,
+        "start": 451530
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1404,
+    "note": "",
+    "question": "For JetBlue in fiscal year 2021, what are the terms for billing partner point purchases under their loyalty program, and which exhibit number designates the Payroll Support Program agreement with the US Treasury?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2021::00223",
+      "jblu-10k-fy2021::00340"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2021",
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "Payments are typically due monthly based on the volume of points sold during the period, and the terms of our contracts are generally from one to ten years . 10.47\nPayroll Support Program Agreement, dated as of April 23, 2020, between JetBlue Airways Corporation and the United States Department of the Treasury\u2014incorporated by reference to Exhibit 10.3 to our Quarterly Report on Form 10-Q for the q",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "multi_passage"
+  },
+  {
+    "answer": "30 partners",
+    "candidate_id": "c-078",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 226137,
+        "start": 225913
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 216659,
+        "start": 215035
+      }
+    ],
+    "leakage": 0.1515,
+    "note": "auto: gold span does not answer the question: The passage mentions 30 partners for redemption, but does not specify the total number including Alaska and its regional partners.",
+    "question": "How many total airline partners could members redeem their frequent flyer mileage credits with according to Alaska Air Group's 2023 annual report?",
+    "source_chunk_ids": [
+      "alk-10k-fy2023::00165"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2023"
+    ],
+    "source_preview": "The Company offers redemption of mileage credits through free, discounted, or upgraded air travel on flights operated by Alaska and its regional partners or on one of its 30 partners, as well as redemption at partner hotels.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "Passenger ticket breakage is recorded at the flight date in fiscal year 2020.",
+    "candidate_id": "c-079",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 232786,
+        "start": 232565
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 213848,
+        "start": 212149
+      }
+    ],
+    "leakage": 0.129,
+    "note": "auto: gold span does not answer the question: The passage states that passenger ticket breakage is recorded at the flight date, but it does not specify when this occurred in fiscal year 2020.",
+    "question": "When did Alaska Air Group record passenger ticket breakage for unused tickets in fiscal year 2020?",
+    "source_chunk_ids": [
+      "alk-10k-fy2020::00172"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "Passenger ticket breakage is recorded at the flight date using estimates made at the time of sale based on the Company\u2019s historical experience of expired tickets, and other facts such as program changes and modifications.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "The company does not intend to early adopt the standard.",
+    "candidate_id": "c-080",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 315178,
+        "start": 315132
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 295615,
+        "start": 293864
+      }
+    ],
+    "leakage": 0.0556,
+    "note": "",
+    "question": "What is JetBlue's position on early adoption of the accounting update related to income tax disclosures introduced in fiscal year 2023?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2023::00238"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "We do not intend to early adopt this standard.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "The Company capitalized $ 34.2 million of costs for engines in 2018.",
+    "candidate_id": "c-081",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 175693,
+        "start": 175503
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 207060,
+        "start": 205750
+      }
+    ],
+    "leakage": 0.0833,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How much did Allegiant Travel capitalize for engine maintenance costs in 2018?",
+    "source_chunk_ids": [
+      "algt-10k-fy2019::00124"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2019"
+    ],
+    "source_preview": "During 2019 and 2018 , the Company capitalized $ 64.1 million and $ 34.2 million of costs for engines with associated amortization expense of $ 11.1 million and $ 4.5 million , respectively.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "Up to 20 years",
+    "candidate_id": "c-082",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 371933,
+        "start": 371839
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 373257,
+        "start": 371948
+      }
+    ],
+    "leakage": 0.08,
+    "note": "",
+    "question": "What is the maximum duration for indemnities related to withholding tax law changes under JetBlue's foreign aircraft leases and mortgages in 2020?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2020::00272"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "The term of these indemnities matches the length of the related lease o r loan up to 20 years.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "The company had 23 aircraft under finance leases as of December 31, 2023.",
+    "candidate_id": "c-083",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2023",
+        "end": 249343,
+        "start": 249190
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 241858,
+        "start": 240081
+      }
+    ],
+    "leakage": 0.1818,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "How many aircraft were held under finance leases according to Allegiant Travel's 2023 annual report?",
+    "source_chunk_ids": [
+      "algt-10k-fy2023::00182"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2023"
+    ],
+    "source_preview": "The Company has finance lease obligations related to 23 aircraft, which impacted the Company's recognized assets and liabilities as of December 31, 2023.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "The negative cash balance was $ 9 million at December 31, 2022.",
+    "candidate_id": "c-084",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 189428,
+        "start": 189157
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "alk-10k-fy2023",
+        "end": 201511,
+        "start": 199719
+      }
+    ],
+    "leakage": 0.1724,
+    "note": "",
+    "question": "What was the negative cash balance in Alaska Air Group's disbursement accounts at the end of 2022?",
+    "source_chunk_ids": [
+      "alk-10k-fy2022::00139"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2022"
+    ],
+    "source_preview": "The amount of the negative cash balance was $ 9 million and $ 7 million at December 31, 2022 and 2021, and is included in accounts payable, with the change in the balance during the year included in other financing activities in the consolidated statements of cash flows.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "2029",
+    "candidate_id": "c-085",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 209526,
+        "start": 209353
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 212904,
+        "start": 211237
+      }
+    ],
+    "leakage": 0.0909,
+    "note": "auto: gold span does not answer the question: The passage states the agreement expires in 2029, not 2021.",
+    "question": "What year does the credit card agreement expiration happen for Allegiant Travel in 2021?",
+    "source_chunk_ids": [
+      "algt-10k-fy2021::00153"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2021"
+    ],
+    "source_preview": "The Allegiant World Mastercard\u00ae is issued by Bank of America through which arrangement points are sold and consideration is received under an agreement that expires in 2029.",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "A hypothetical 100 basis point change in interest rates would have affected interest expense on variable rate debt by approximately $8.2 million during 2022.",
+    "candidate_id": "c-086",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2022",
+        "end": 183322,
+        "start": 183059
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "algt-10k-fy2021",
+        "end": 173384,
+        "start": 171885
+      }
+    ],
+    "leakage": 0.2121,
+    "note": "",
+    "question": "What was the estimated impact on interest expense from a one percentage point change in interest rates for Allegiant Travel Company during 2022?",
+    "source_chunk_ids": [
+      "algt-10k-fy2022::00134"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2022"
+    ],
+    "source_preview": "As we had higher balances of variable rate debt prior to the repayment of our Term Loan B in August 2022, a hypothetical 100 basis point change in interest rates would have affected interest expense on variable rate debt by approximately $8.2 million during 2022.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "Allegiant Travel recognized $17.6 million of amortization expense for engine major maintenance in the year ended December 31, 2020.",
+    "candidate_id": "c-087",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 175681,
+        "start": 175493
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "algt-10k-fy2019",
+        "end": 145201,
+        "start": 143846
+      }
+    ],
+    "leakage": 0.3333,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What was the total amortization expense recognized for engine major maintenance by Allegiant Travel in 2020?",
+    "source_chunk_ids": [
+      "algt-10k-fy2020::00127"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "For the year ended December 31, 2020, the Company recognized $17.6 million of amortization expense for the cost of engine major maintenance as a component of depreciation and amortization.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "All employees on these temporary leave programs were called back to work by October 1, 2021.",
+    "candidate_id": "c-088",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 204443,
+        "start": 204351
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 226349,
+        "start": 224557
+      }
+    ],
+    "leakage": 0.3529,
+    "note": "",
+    "question": "What was the status by late 2021 of all employees who had participated in temporary leave programs at Alaska Air Group?",
+    "source_chunk_ids": [
+      "alk-10k-fy2021::00149"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "All employees on these temporary leave programs were called back to work by October 1, 2021.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "$136 million",
+    "candidate_id": "c-089",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 336032,
+        "start": 335979
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 321062,
+        "start": 319281
+      }
+    ],
+    "leakage": 0.1818,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What was the principal amount of JetBlue's 2020-1 Series B enhanced equipment notes at the end of fiscal year 2022?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2022::00249"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "2020-1 Series B, due through 2028 136 7.8 % 155 7.8 %",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "551 million",
+    "candidate_id": "c-090",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 295769,
+        "start": 295660
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 361660,
+        "start": 359873
+      }
+    ],
+    "leakage": 0.1667,
+    "note": "auto: gold span does not answer the question: The passage does not mention the Tax Cuts and Jobs Act or the new lease accounting standard.",
+    "question": "What was the provisional benefit amount initially recognized by JetBlue in 2017 related to the Tax Cuts and Jobs Act before factoring in the adoption of the new lease accounting standard?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2019::00221"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "As a result of these estimates, the Company recognized a provisional benefit in the amount of $ 551 million .",
+    "status": "rejected",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "The $150 million credit facility expires in March 2022 and is secured by certain accounts receivable, spare engines, spare parts and ground service equipment.",
+    "candidate_id": "c-091",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2019",
+        "end": 223089,
+        "start": 222922
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 262346,
+        "start": 260914
+      }
+    ],
+    "leakage": 0.1429,
+    "note": "",
+    "question": "What is the expiration date and asset security for the credit facility that has a borrowing capacity of $150 million for Alaska Air Group in 2019?",
+    "source_chunk_ids": [
+      "alk-10k-fy2019::00160"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2019"
+    ],
+    "source_preview": "A third credit facility for $ 150 million expires in March 2022 and is secured by certain accounts receivable, spare engines, spare parts and ground service equipment.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "Exhibit 10.31(e) is a Form of Performance Share Unit Award Agreement as amended, incorporated by reference to Exhibit 10.1 to a Quarterly Report on Form 10-Q for the quarter ended September 30, 2014.",
+    "candidate_id": "c-092",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2019",
+        "end": 374602,
+        "start": 374413
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 441440,
+        "start": 439802
+      }
+    ],
+    "leakage": 0.3,
+    "note": "",
+    "question": "What is the exhibit number and filing reference for the JetBlue Airways Corporation performance share unit award agreement as amended in the 2019 fiscal year report?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2019::00276"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2019"
+    ],
+    "source_preview": "10.31(e)*\n\nForm of Performance Share Unit Award Agreement as amended\u2014incorporated by reference to Exhibit 10.1 to our Quarterly Report on Form 10-Q for the quarter ended September 30, 2014.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "10.18#",
+    "candidate_id": "c-093",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2021",
+        "end": 297387,
+        "start": 297267
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "alk-10k-fy2022",
+        "end": 302095,
+        "start": 300353
+      }
+    ],
+    "leakage": 0.2174,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "In Alaska Air Group's 2021 fiscal year report, what is the exhibit number listed for Supplemental Agreement No. 15 with Boeing?",
+    "source_chunk_ids": [
+      "alk-10k-fy2021::00215"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2021"
+    ],
+    "source_preview": "10.18#\n\nSupplemental Agreement No. 15 to Purchase Agreement No. 3866 between the Boeing Company and Alaska Airlines Inc.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "May 14, 2013",
+    "candidate_id": "c-094",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2022",
+        "end": 475295,
+        "start": 474982
+      }
+    ],
+    "known_distractors": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 434023,
+        "start": 432521
+      }
+    ],
+    "leakage": 0.2051,
+    "note": "",
+    "question": "In JetBlue's 2022 annual report, what is the exact date of Amendment 17 to the Embraer purchase agreement?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2022::00350"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2022"
+    ],
+    "source_preview": "Amendment 17 to Purchase Agreement DCT-025/2003, dated as of May 14, 2013 between Embraer S.A. (formerly known as Embraer\u2014Empresa Brasileira de Aeron\u00e1utica S.A.) and JetBlue Airways Corporation\u2014incorporated by reference to Exhibit 10.17(q) to our Quarterly Report on Form 10-Q for the quarter ended June 30, 2013.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "disambiguation"
+  },
+  {
+    "answer": "As of December 31, 2020, options for 50 additional A220-300 aircraft deliveries remained available to the company.",
+    "candidate_id": "c-095",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2020",
+        "end": 397811,
+        "start": 397709
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2105,
+    "note": "",
+    "question": "How many aircraft options remained available for delivery as of the end of fiscal year 2020 at JetBlue?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2020::00292"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2020"
+    ],
+    "source_preview": "Options for 50 additional A220-300 aircraft deliveries remain available to us as of December 31, 2020.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "negation"
+  },
+  {
+    "answer": "They filed a Notice of Appeal on January 19, 2024.",
+    "candidate_id": "c-096",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2023",
+        "end": 118107,
+        "start": 117893
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.0938,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What actions did JetBlue and Spirit take after the court issued its permanent injunction against their merger in fiscal year 2023?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2023::00305"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2023"
+    ],
+    "source_preview": "On January 19, 2024, JetBlue and Spirit filed a Notice of Appeal with respect to the January 17, 2024 Final Judgment and Order and the Court\u2019s corresponding January 16, 2024 Findings of Facts and Conclusion of Law.",
+    "status": "excluded",
+    "sufficient": "any",
+    "type": "negation"
+  },
+  {
+    "answer": "In March 2020, Alaska Air Group suspended its share repurchase program indefinitely.",
+    "candidate_id": "c-097",
+    "gold_spans": [
+      {
+        "doc_id": "alk-10k-fy2020",
+        "end": 121624,
+        "start": 121545
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.1875,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "When did Alaska Air Group halt its share buyback program during fiscal year 2020?",
+    "source_chunk_ids": [
+      "alk-10k-fy2020::00217"
+    ],
+    "source_doc_ids": [
+      "alk-10k-fy2020"
+    ],
+    "source_preview": "In March 2020, the Company suspended the share repurchase program indefinitely.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "negation"
+  },
+  {
+    "answer": "As of December 31, 2020, there was no unrecognized compensation cost for either cash-settled SARs or stock options.",
+    "candidate_id": "c-098",
+    "gold_spans": [
+      {
+        "doc_id": "algt-10k-fy2020",
+        "end": 253381,
+        "start": 253266
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2381,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What types of stock awards had no unrecognized compensation cost remaining for Allegiant Travel at the end of fiscal year 2020?",
+    "source_chunk_ids": [
+      "algt-10k-fy2020::00182"
+    ],
+    "source_doc_ids": [
+      "algt-10k-fy2020"
+    ],
+    "source_preview": "As of December 31, 2020, there was no unrecognized compensation cost for either cash-settled SARs or stock options.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "negation"
+  },
+  {
+    "answer": "JetBlue adopted the 2020 Omnibus Equity Incentive Plan.",
+    "candidate_id": "c-100",
+    "gold_spans": [
+      {
+        "doc_id": "jblu-10k-fy2021",
+        "end": 452591,
+        "start": 452406
+      }
+    ],
+    "known_distractors": [],
+    "leakage": 0.2,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What specific equity incentive plan was adopted by JetBlue in fiscal year 2020?",
+    "source_chunk_ids": [
+      "jblu-10k-fy2021::00340"
+    ],
+    "source_doc_ids": [
+      "jblu-10k-fy2021"
+    ],
+    "source_preview": "JetBlue Airways Corporation 2020 Omnibus Equity Incentive Plan\u2014incorporated by reference to Exhibit 10.31 to our Current Report on From 8-K dated May 14, 2020 and filed on May 20, 2020.",
+    "status": "auto_ok",
+    "sufficient": "any",
+    "type": "negation"
+  },
+  {
+    "answer": "The SEC Form 10-K discloses executive compensation in aggregate or through proxy statements rather than detailed individual executive salary breakdowns for the specific fiscal year within the standard operating reports of this corpus.",
+    "candidate_id": "c-101",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "What is the specific base salary and performance bonus paid to JetBlue's Chief Executive Officer for the fiscal year ended December 31, 2023?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers Alaska Air Group, JetBlue Airways, and Allegiant Travel for fiscal years 2019 through 2023, and does not contain forward-looking operational metrics for Delta Air Lines or data for 2024.",
+    "candidate_id": "c-102",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What is the specific projected daily passenger count for Delta Air Lines on domestic routes for the third quarter of 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers Alaska Air Group, JetBlue, and Allegiant Travel for fiscal years 2019 through 2023, and does not contain forward-looking operational statistics for Delta Air Lines in 2024.",
+    "candidate_id": "c-103",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What is the projected daily passenger count and average fare for Delta Air Lines flights during the second quarter of fiscal year 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers SEC Form 10-K filings for Alaska Air Group, JetBlue Airways, and Allegiant Travel for fiscal years 2019 through 2023, and does not include data for Delta Air Lines or future projections for 2024.",
+    "candidate_id": "c-104",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "What is the projected total passenger revenue and capacity growth for Delta Air Lines for the fiscal year ending December 31, 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers Alaska Air Group, JetBlue, and Allegiant Travel through fiscal year 2023, and does not contain forward-looking quarterly projections for Delta Air Lines.",
+    "candidate_id": "c-105",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What is the projected passenger load factor for Delta Air Lines for the first quarter of fiscal year 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers Alaska Air Group, JetBlue, and Allegiant Travel for fiscal years 2019 through 2023, and does not contain financial projections for Delta Air Lines or for periods beyond 2023.",
+    "candidate_id": "c-106",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "auto: passed pre-screen; sampled for spot-check but not human-reviewed",
+    "question": "What is the projected passenger capacity growth and estimated fuel cost per gallon for Delta Air Lines for the fiscal year ending December 31, 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "While the 10-K discloses overall executive compensation summaries and compensation committee principles, it does not detail the exact individual payout amounts or specific performance metric achievements for every named executive officer down to the individual level beyond what is required in the standard proxy statement tables.",
+    "candidate_id": "c-107",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "What is the specific bonus payout received by JetBlue's Chief Executive Officer under the annual incentive plan for the fiscal year 2023?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only contains filings for Alaska Air Group, JetBlue Airways, and Allegiant Travel, and does not include Delta Air Lines. Additionally, 10-K filings do not provide specific forward-looking projections for the next fiscal year's detailed operating metrics in that manner.",
+    "candidate_id": "c-108",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "What is the projected capacity growth and fuel cost hedge percentage for Delta Air Lines for the fiscal year ending December 31, 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers SEC 10-K filings for Alaska Air Group, JetBlue, and Allegiant Travel, and does not contain financial information for Delta Air Lines.",
+    "candidate_id": "c-109",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "excluded: flagged by pre-screen, never human-reviewed",
+    "question": "What was the total revenue generated by Delta Air Lines in the fiscal year 2021?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "excluded",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers Alaska Air Group, JetBlue, and Allegiant Travel for fiscal years 2019 through 2023, and does not include projections for 2024 or data for Delta Air Lines.",
+    "candidate_id": "c-110",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "What is the projected breakdown of passenger traffic and ancillary revenue per enplaned passenger for Delta Air Lines for the fiscal year 2024?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  },
+  {
+    "answer": "The corpus only covers Alaska Air Group, JetBlue Airways, and Allegiant Travel for fiscal years 2019 through 2023, and does not contain financial or operational data for Delta Air Lines.",
+    "candidate_id": "c-111",
+    "gold_spans": [],
+    "known_distractors": [],
+    "leakage": 0.0,
+    "note": "",
+    "question": "What were the quarterly breakdown of passenger revenue and load factors for Delta Air Lines during the fiscal year ended December 31, 2022?",
+    "source_chunk_ids": [],
+    "source_doc_ids": [],
+    "source_preview": "(no supporting passage -- unanswerable by design)",
+    "status": "auto_ok",
+    "sufficient": "all",
+    "type": "unanswerable"
+  }
+]

@@ -1,0 +1,74 @@
+arm:
+  candidate_depth: 10
+  description: 'Baseline. Dense retrieval only, no fusion, no reranking. Every other
+    arm is measured against this one.
+
+    '
+  fusion: none
+  fusion_pool_depth: null
+  name: A_dense
+  rerank: false
+  rrf_k: 60
+  use_dense: true
+  use_sparse: false
+base:
+  chunker:
+    max_chars: 1800
+    overlap_chars: 200
+    strategy: recursive_char
+  corpus:
+    manifest_path: corpus/manifest.json
+    raw_dir: corpus/raw
+    text_dir: corpus/text
+  embedding:
+    batch_size: 32
+    device: cpu
+    model_id: BAAI/bge-small-en-v1.5
+    normalize: true
+    query_prefix: 'Represent this sentence for searching relevant passages: '
+    revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a
+  eval:
+    bootstrap_iterations: 10000
+    bootstrap_seed: 20240921
+    eval_set_path: evalset/eval_set_v1.jsonl
+    eval_set_version: '1.0'
+    k_primary: 5
+    k_secondary: 10
+    overlap_threshold: 0.5
+    split_path: evalset/split.json
+  generator:
+    max_concurrency: 2
+    max_output_tokens: 1024
+    max_retries: 5
+    model_id: gemini-3.5-flash-lite
+    requests_per_minute: 12
+    temperature: 0.0
+    timeout_s: 90.0
+  judge:
+    max_concurrency: 2
+    max_output_tokens: 512
+    max_retries: 5
+    model_id: gemini-3.5-flash-lite
+    requests_per_minute: 12
+    temperature: 0.0
+    timeout_s: 90.0
+  latency:
+    p95_generation_ms: 4000
+    p95_rerank_ms: 700
+    p95_retrieval_ms: 300
+    p95_total_ms: 5000
+  prompts:
+    answer_template: src/generate/prompts/answer_v1.txt
+    judge_template: src/generate/prompts/judge_v1.txt
+  reranker:
+    batch_size: 32
+    device: cpu
+    max_length: 512
+    model_id: BAAI/bge-reranker-base
+    revision: 2cfc18c9415c912f9d8155881c133215df768a70
+  store:
+    collection: corpus_v1
+    hnsw_ef_search: 128
+    kind: chroma
+    path: indexes
+    qdrant_url: http://localhost:6333

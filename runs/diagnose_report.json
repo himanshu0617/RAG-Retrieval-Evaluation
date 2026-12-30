@@ -1,0 +1,45 @@
+{
+  "chunks": {
+    "count": 3867,
+    "documents": 15,
+    "chars_min": 441,
+    "chars_p50": 1622,
+    "chars_p95": 1791,
+    "chars_max": 1799,
+    "chars_mean": 1562.8
+  },
+  "near_duplicates": {
+    "sampled": 500,
+    "threshold": 0.95,
+    "density": 0.538,
+    "mean_nearest": 0.9471
+  },
+  "vocabulary_overlap": {
+    "queries": 40,
+    "mean_overlap": 0.6063,
+    "median_overlap": 0.6396
+  },
+  "arm_disagreement": {
+    "queries": 40,
+    "k": 5,
+    "changed_fraction": 1.0,
+    "mean_jaccard": 0.147
+  },
+  "latency": {
+    "A_dense": {
+      "p50_ms": 12.2,
+      "p95_ms": 18.7
+    },
+    "D_fusion_rerank": {
+      "p50_ms": 11232.8,
+      "p95_ms": 15819.2
+    }
+  },
+  "proxy_relevance": {
+    "queries": 40,
+    "mean_top1_score": 0.8526,
+    "median_top1_score": 0.9785,
+    "note": "PROXY, NOT A METRIC: a cross-encoder scoring retrieval it helped produce. No ground truth is involved. Do not quote as accuracy."
+  },
+  "recommendation": "high near-duplicate density (54%) and high query-document vocabulary overlap (61%), and the treatment moves 100% of results -- hybrid retrieval and reranking are both likely to help on this corpus; run `eval` with labelled questions to confirm."
+}

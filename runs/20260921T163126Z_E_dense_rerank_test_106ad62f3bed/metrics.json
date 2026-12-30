@@ -1,0 +1,17 @@
+{
+  "answer": {
+    "note": "Generation and judging land in M8.",
+    "status": "not_implemented"
+  },
+  "arm": "E_dense_rerank",
+  "config_hash": "106ad62f3bed",
+  "items_evaluated": 56,
+  "items_scored_for_retrieval": 49,
+  "retrieval": {
+    "mrr@5": 0.287755,
+    "ndcg@10": 0.341821,
+    "precision@5": 0.089796,
+    "recall@10": 0.428571,
+    "recall@5": 0.306122
+  }
+}

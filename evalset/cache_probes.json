@@ -1,0 +1,288 @@
+{
+  "note": "Semantic cache probe set. Near-misses are constructed by swapping the fiscal year or carrier, so they differ by construction. Paraphrases are model-drafted and verified to preserve year and carrier. This is not the retrieval eval set.",
+  "generator": {
+    "model_id": "gemini-3.5-flash-lite"
+  },
+  "pairs": [
+    {
+      "a": "How many new workers did Alaska Air Group hire during the 2022 fiscal year?",
+      "b": "How many new workers did Alaska Air Group hire during the 2019 fiscal year?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2022 -> 2019"
+    },
+    {
+      "a": "What percentage of Alaska Air Group's total revenue came from cargo and other sources in 2020?",
+      "b": "What percentage of Alaska Air Group's total revenue came from cargo and other sources in 2019?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2020 -> 2019"
+    },
+    {
+      "a": "When did Allegiant resume building its Florida resort project after pausing it for the pandemic?",
+      "b": "When did Alaska Air Group resume building its Florida resort project after pausing it for the pandemic?",
+      "should_hit": false,
+      "kind": "carrier_swap",
+      "note": "algt -> alk"
+    },
+    {
+      "a": "How many total bases did Allegiant Travel have, including future ones mentioned, as of early 2021?",
+      "b": "How many total bases did Allegiant Travel have, including future ones mentioned, as of early 2019?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2021 -> 2019"
+    },
+    {
+      "a": "How many cities were being served by Allegiant according to their 2019 report?",
+      "b": "How many cities were being served by Allegiant according to their 2020 report?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2019 -> 2020"
+    },
+    {
+      "a": "How does Allegiant Travel distribute its tickets to customers as of 2022?",
+      "b": "How does Allegiant Travel distribute its tickets to customers as of 2019?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2022 -> 2019"
+    },
+    {
+      "a": "What primary communication channel does Allegiant Travel use to market products cost-effectively using customer data collected from direct bookings in 2023?",
+      "b": "What primary communication channel does Allegiant Travel use to market products cost-effectively using customer data collected from direct bookings in 2019?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2023 -> 2019"
+    },
+    {
+      "a": "When did JetBlue announce that it would not appeal the court ruling regarding its partnership with American Airlines?",
+      "b": "When did Alaska Air Group announce that it would not appeal the court ruling regarding its partnership with American Airlines?",
+      "should_hit": false,
+      "kind": "carrier_swap",
+      "note": "jblu -> alk"
+    },
+    {
+      "a": "What is JetBlue's ownership stake percentage as a minority investor in JFK Millennium Partner LLC?",
+      "b": "What is Alaska Air Group's ownership stake percentage as a minority investor in JFK Millennium Partner LLC?",
+      "should_hit": false,
+      "kind": "carrier_swap",
+      "note": "jblu -> alk"
+    },
+    {
+      "a": "What is the name of Alaska Air Group's loyalty program as mentioned in their 2019 report?",
+      "b": "What is the name of Alaska Air Group's loyalty program as mentioned in their 2020 report?",
+      "should_hit": false,
+      "kind": "year_swap",
+      "note": "2019 -> 2020"
+    },
+    {
+      "a": "What was the average price paid per share for common stock buybacks in October 2019 by Allegiant Travel?",
+      "b": "For Allegiant Travel in 2019, what were the total aircraft acquisition obligations under purchase agreements, and how much was capitalized for major maintenance of Airbus airframes?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['algt'] ['2019'], different questions"
+    },
+    {
+      "a": "What was the total monetary amount of the final judgment entered against Virgin America and Alaska Airlines in February 2019 regarding the flight attendant class action lawsuit?",
+      "b": "How do cooperative commercial partnerships with other carriers benefit Alaska Air Group's loyalty program according to their 2019 report?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['alk'] ['2019'], different questions"
+    },
+    {
+      "a": "For Alaska Air Group in 2019, what was the total dollar amount of capital returned to shareholders, and what was the approximate financial liability amount from the final judgment entered against them in the flight attendant class action lawsuit?",
+      "b": "What is the expiration date and asset security for the credit facility that has a borrowing capacity of $150 million for Alaska Air Group in 2019?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['alk'] ['2019'], different questions"
+    },
+    {
+      "a": "How many part-time staff members did JetBlue have on average during the 2019 fiscal year?",
+      "b": "What year does the lease for JetBlue's corporate offices in New York expire according to their 2019 annual report?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['jblu'] ['2019'], different questions"
+    },
+    {
+      "a": "At JetBlue, how many employee affinity networks existed as of late 2019?",
+      "b": "What is the exhibit number and filing reference for the JetBlue Airways Corporation performance share unit award agreement as amended in the 2019 fiscal year report?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['jblu'] ['2019'], different questions"
+    },
+    {
+      "a": "What was the net loss reported by Allegiant Travel for the 2020 fiscal year due to the pandemic?",
+      "b": "What was the amortization expense for deferred engine maintenance for Allegiant in 2020, and what type of special charges related to non-airline initiatives like Sunseeker Resort were recorded in the same fiscal year?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['algt'] ['2020'], different questions"
+    },
+    {
+      "a": "What was the total amortization expense recognized for engine major maintenance by Allegiant Travel in 2020?",
+      "b": "What types of stock awards had no unrecognized compensation cost remaining for Allegiant Travel at the end of fiscal year 2020?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['algt'] ['2020'], different questions"
+    },
+    {
+      "a": "What was the average age of Alaska Air Group's Q400 aircraft at the end of fiscal year 2020?",
+      "b": "What percentage of Alaska Air Group's total revenue came from cargo and other sources in fiscal year 2020?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['alk'] ['2020'], different questions"
+    },
+    {
+      "a": "What was the average age of Alaska Air's turboprop Q400 planes at the close of 2020?",
+      "b": "What was the total amount of cash and marketable securities held by Alaska Air Group at the end of fiscal year 2020, and how does the company account for revenue from unused tickets that are anticipated to expire?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['alk'] ['2020'], different questions"
+    },
+    {
+      "a": "What was JetBlue's average daily cash burn in the fourth quarter of 2020?",
+      "b": "What kind of natural or ecological event does JetBlue warn could negatively impact travel to destination cities in fiscal year 2020?",
+      "should_hit": false,
+      "kind": "same_scope_different_question",
+      "note": "both ['jblu'] ['2020'], different questions"
+    },
+    {
+      "a": "In what year did the COVID-19 pandemic begin, according to JetBlue's 2021 annual report?",
+      "b": "According to JetBlue's 2021 annual report, when did the COVID-19 pandemic start?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "By what year does Alaska Air Group plan to completely retire its Airbus A320 aircraft from the operating fleet?",
+      "b": "When is the target year for Alaska Air Group to phase out the last of its Airbus A320 planes from active service?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "How many total active workers did Alaska Air Group have at the end of fiscal year 2023?",
+      "b": "What was the overall headcount of active employees for Alaska Air Group at the close of fiscal year 2023?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What emerging wireless technology rollout does Alaska Air Group monitor for potential disruptive impacts on operations as of 2021?",
+      "b": "As of 2021, which new wireless technology deployment is being monitored by Alaska Air Group for possible operational disruptions?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What methods does JetBlue usually use to pay for new aircraft in fiscal year 2023?",
+      "b": "How did JetBlue typically fund its new aircraft purchases during the 2023 fiscal year?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What company is Alaska Air Group planning to acquire in its pending transaction mentioned in the 2023 report?",
+      "b": "Which company does the 2023 report state Alaska Air Group intends to buy through its upcoming deal?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "How much money did JetBlue commit to spending on new aircraft purchases as of the end of fiscal year 2022?",
+      "b": "What was the total expenditure authorized by JetBlue for new aircraft acquisitions by the close of fiscal year 2022?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What is the maximum allowed percentage of voting stock that non-U.S. citizens can own or control for Allegiant Travel in 2021?",
+      "b": "In 2021, what was the highest permissible limit of voting shares that non-U.S. citizens were permitted to own or direct in Allegiant Travel?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What specific federal agency has issued recent directives regarding aircraft maintenance and operation that led to major expenses for Allegiant Travel in 2023?",
+      "b": "Which particular federal agency released late-breaking orders concerning the upkeep and flying of planes that resulted in significant costs for Allegiant Travel during 2023?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What operational vulnerability does Alaska Air Group attribute to office employees continuing to work from home in 2022?",
+      "b": "In 2022, what business vulnerability did Alaska Air Group blame on remote office staff?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "During which months does JetBlue experience high vacation and leisure demand on its Florida routes in fiscal year 2021?",
+      "b": "In fiscal year 2021, what months did JetBlue see high demand for vacation and leisure travel on its Florida routes?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What percentage of total operating costs were made up by labor expenses for Allegiant Travel in 2022?",
+      "b": "In 2022, what share of total operating expenses did labor costs represent for Allegiant Travel?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What is the average age of the Airbus A319 aircraft in Allegiant Travel's fleet for fiscal year 2021?",
+      "b": "During fiscal year 2021, what was the mean age of the Airbus A319 planes operated by Allegiant Travel?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "How many workers did Alaska Air Group hire during the 2022 fiscal year?",
+      "b": "What was the total number of employees hired by Alaska Air Group over the course of the 2022 fiscal year?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What is the timeline for the construction and financing of Allegiant's hotel and vacation property project in Florida during 2021?",
+      "b": "During 2021, what was the schedule for financing and building Allegiant's Florida vacation and hotel property venture?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "How many total operational hubs did Allegiant Travel have scheduled by mid-2021?",
+      "b": "By the middle of 2021, what was the total number of operational hubs Allegiant Travel had planned?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "When did JetBlue decide against challenging the judicial ruling that blocked its regional carrier partnership?",
+      "b": "At what point did JetBlue opt not to appeal the court decision that halted its regional carrier alliance?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What financial commitment did JetBlue make in late 2022 to participate in the new airport terminal project at JFK?",
+      "b": "How much money did JetBlue agree to invest in the upcoming JFK airport terminal development during the latter part of 2022?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "What factors gave JetBlue a financial edge over rivals before the 2020 health crisis?",
+      "b": "What drove JetBlue's financial advantage over its competitors prior to the 2020 health crisis?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    },
+    {
+      "a": "How many total staff members did Alaska Air Group have across all its operating units at the close of 2023?",
+      "b": "At the end of 2023, what was the total employee count across all operating units of Alaska Air Group?",
+      "should_hit": true,
+      "kind": "paraphrase",
+      "note": ""
+    }
+  ]
+}

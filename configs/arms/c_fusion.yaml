@@ -1,0 +1,11 @@
+name: C_fusion
+description: >
+  BM25 + dense fused with reciprocal rank fusion, no reranking. Isolates the
+  gain from fusion alone.
+use_dense: true
+use_sparse: true
+fusion: rrf
+rrf_k: 20             # dev sweep: best mrr at depth 25
+fusion_pool_depth: 25 # dev sweep: 25 beat 10/50/100
+candidate_depth: 10
+rerank: false

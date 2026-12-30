@@ -1,0 +1,675 @@
+{
+  "pairs": 40,
+  "sweep_naive": [
+    {
+      "threshold": 0.7,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 14,
+      "false_hit_rate": 0.7,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.71,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 13,
+      "false_hit_rate": 0.65,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.72,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 13,
+      "false_hit_rate": 0.65,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.73,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 13,
+      "false_hit_rate": 0.65,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.74,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 12,
+      "false_hit_rate": 0.6,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.75,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 11,
+      "false_hit_rate": 0.55,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.76,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.77,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.78,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.79,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.8,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.81,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.82,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 10,
+      "false_hit_rate": 0.5,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.83,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 8,
+      "false_hit_rate": 0.4,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.84,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 8,
+      "false_hit_rate": 0.4,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.85,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 19,
+      "hit_rate": 0.95,
+      "near_miss_pairs": 20,
+      "false_hits": 8,
+      "false_hit_rate": 0.4,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.86,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 19,
+      "hit_rate": 0.95,
+      "near_miss_pairs": 20,
+      "false_hits": 8,
+      "false_hit_rate": 0.4,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.87,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 19,
+      "hit_rate": 0.95,
+      "near_miss_pairs": 20,
+      "false_hits": 8,
+      "false_hit_rate": 0.4,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.88,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 18,
+      "hit_rate": 0.9,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.89,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 18,
+      "hit_rate": 0.9,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.9,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 16,
+      "hit_rate": 0.8,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.91,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 15,
+      "hit_rate": 0.75,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.92,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 14,
+      "hit_rate": 0.7,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.93,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 10,
+      "hit_rate": 0.5,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.94,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 7,
+      "hit_rate": 0.35,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.95,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 5,
+      "hit_rate": 0.25,
+      "near_miss_pairs": 20,
+      "false_hits": 7,
+      "false_hit_rate": 0.35,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.96,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 5,
+      "hit_rate": 0.25,
+      "near_miss_pairs": 20,
+      "false_hits": 5,
+      "false_hit_rate": 0.25,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.97,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 5,
+      "hit_rate": 0.25,
+      "near_miss_pairs": 20,
+      "false_hits": 2,
+      "false_hit_rate": 0.1,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.98,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 2,
+      "hit_rate": 0.1,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.99,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 1,
+      "hit_rate": 0.05,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    }
+  ],
+  "sweep_entity_gated": [
+    {
+      "threshold": 0.7,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 4,
+      "false_hit_rate": 0.2,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.71,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 3,
+      "false_hit_rate": 0.15,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.72,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 3,
+      "false_hit_rate": 0.15,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.73,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 3,
+      "false_hit_rate": 0.15,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.74,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 2,
+      "false_hit_rate": 0.1,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.75,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 1,
+      "false_hit_rate": 0.05,
+      "within_spec": false
+    },
+    {
+      "threshold": 0.76,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.77,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.78,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.79,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.8,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.81,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.82,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.83,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.84,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 20,
+      "hit_rate": 1.0,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.85,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 19,
+      "hit_rate": 0.95,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.86,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 19,
+      "hit_rate": 0.95,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.87,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 19,
+      "hit_rate": 0.95,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.88,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 18,
+      "hit_rate": 0.9,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.89,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 18,
+      "hit_rate": 0.9,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.9,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 16,
+      "hit_rate": 0.8,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.91,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 15,
+      "hit_rate": 0.75,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.92,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 14,
+      "hit_rate": 0.7,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.93,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 10,
+      "hit_rate": 0.5,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.94,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 7,
+      "hit_rate": 0.35,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.95,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 5,
+      "hit_rate": 0.25,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.96,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 5,
+      "hit_rate": 0.25,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.97,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 5,
+      "hit_rate": 0.25,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.98,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 2,
+      "hit_rate": 0.1,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    },
+    {
+      "threshold": 0.99,
+      "paraphrase_pairs": 20,
+      "paraphrase_hits": 1,
+      "hit_rate": 0.05,
+      "near_miss_pairs": 20,
+      "false_hits": 0,
+      "false_hit_rate": 0.0,
+      "within_spec": true
+    }
+  ],
+  "recommended": {
+    "threshold": 0.8,
+    "paraphrase_pairs": 20,
+    "paraphrase_hits": 20,
+    "hit_rate": 1.0,
+    "near_miss_pairs": 20,
+    "false_hits": 0,
+    "false_hit_rate": 0.0,
+    "within_spec": true
+  },
+  "best_naive_within_spec": {
+    "threshold": 0.98,
+    "paraphrase_pairs": 20,
+    "paraphrase_hits": 2,
+    "hit_rate": 0.1,
+    "near_miss_pairs": 20,
+    "false_hits": 0,
+    "false_hit_rate": 0.0,
+    "within_spec": true
+  },
+  "gate": "exact match on (fiscal years, carriers) mentioned in the question, applied before cosine similarity",
+  "selection_rule": "midpoint of the contiguous threshold band achieving the highest paraphrase hit rate with false-hit rate <= 2% (spec Section 10); the midpoint rather than an edge, to keep margin against both false hits and missed paraphrases",
+  "score_separation": {
+    "paraphrase": [
+      0.9912,
+      0.8707,
+      0.9386,
+      0.9255,
+      0.9205,
+      0.9257,
+      0.9227,
+      0.9056,
+      0.8437,
+      0.8907,
+      0.9849,
+      0.9484,
+      0.9727,
+      0.971,
+      0.9372,
+      0.9776,
+      0.8963,
+      0.9106,
+      0.9413,
+      0.9335
+    ],
+    "near_miss": [
+      0.9565,
+      0.958,
+      0.8266,
+      0.9798,
+      0.9606,
+      0.9624,
+      0.9791,
+      0.8225,
+      0.8721,
+      0.9642,
+      0.6973,
+      0.6148,
+      0.7402,
+      0.6771,
+      0.6728,
+      0.7018,
+      0.7359,
+      0.7503,
+      0.683,
+      0.6631
+    ]
+  }
+}
